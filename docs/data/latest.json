@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T23:43+00:00",
- "as_of": "2026-12-11",
+ "generated_at": "2026-12-12T14:57+00:00",
+ "as_of": "2026-12-12",
  "days_left": 0,
  "live_data": true,
  "generic": {
@@ -15,7 +15,7 @@
     "population": "lv",
     "margin": 8.0,
     "adjusted": 8.0,
-    "weight": 0.083,
+    "weight": 0.077,
     "tier": "538 2.8/3",
     "partisan": null,
     "url": "https://www.ipsos.com/en-us/reutersipsos-early-november-survey",
@@ -42,7 +42,7 @@
     "population": "rv",
     "margin": 8.0,
     "adjusted": 8.0,
-    "weight": 0.015,
+    "weight": 0.014,
     "tier": "538 2.5/3",
     "partisan": null,
     "url": "https://www.pewresearch.org/politics/2026/10/08/with-americans-in-a-sour-mood-democratic-voters-are-more-engaged-in-midterms",
@@ -69,7 +69,7 @@
     "population": "lv",
     "margin": 9.0,
     "adjusted": 8.8,
-    "weight": 0.011,
+    "weight": 0.01,
     "tier": "Manual A",
     "partisan": null,
     "url": "https://assets1.cbsnewsstatic.com/hub/cms/prod_cms_alt/file/2026/10/04/0957ee32-a848-4872-b659-14303d3d3734/cbsnews_20261004_sun.pdf",
@@ -174,9 +174,9 @@
  },
  "control": {
   "senate": {
-   "p_d_control": 0.8447,
-   "p_r_control": 0.1536,
-   "p_depends_on_independent": 0.0017,
+   "p_d_control": 0.8436,
+   "p_r_control": 0.1549,
+   "p_depends_on_independent": 0.0016,
    "d_seats_median": 52,
    "d_seats_mean": 52.3,
    "i_seats_mean": 0.09,
@@ -203,67 +203,67 @@
     },
     {
      "seats": 44,
-     "pct": 0.115
+     "pct": 0.12
     },
     {
      "seats": 45,
-     "pct": 0.28
+     "pct": 0.275
     },
     {
      "seats": 46,
-     "pct": 0.4
+     "pct": 0.41
     },
     {
      "seats": 47,
-     "pct": 0.83
+     "pct": 0.85
     },
     {
      "seats": 48,
-     "pct": 1.87
+     "pct": 1.855
     },
     {
      "seats": 49,
-     "pct": 4.025
+     "pct": 4.09
     },
     {
      "seats": 50,
-     "pct": 7.83
+     "pct": 7.865
     },
     {
      "seats": 51,
-     "pct": 14.71
+     "pct": 14.755
     },
     {
      "seats": 52,
-     "pct": 21.09
+     "pct": 21.04
     },
     {
      "seats": 53,
-     "pct": 23.035
+     "pct": 22.82
     },
     {
      "seats": 54,
-     "pct": 16.78
+     "pct": 16.8
     },
     {
      "seats": 55,
-     "pct": 6.14
+     "pct": 6.23
     },
     {
      "seats": 56,
-     "pct": 1.875
+     "pct": 1.855
     },
     {
      "seats": 57,
-     "pct": 0.535
+     "pct": 0.555
     },
     {
      "seats": 58,
-     "pct": 0.2
+     "pct": 0.19
     },
     {
      "seats": 59,
-     "pct": 0.06
+     "pct": 0.065
     },
     {
      "seats": 60,
@@ -835,21 +835,21 @@
     "structural": -3.79,
     "expert": -1.14,
     "poll_avg": 1.38,
-    "poll_weight": 0.77,
-    "mean": 0.5,
+    "poll_weight": 0.76,
+    "mean": 0.46,
     "race_sd": 3.23,
     "nat_sd": 2.0,
     "total_sd": 3.8,
-    "p_model": 0.5521
+    "p_model": 0.5486
    },
    "markets": {
-    "Kalshi": 0.3711
+    "Kalshi": 0.3838
    },
    "market_urls": {
     "Kalshi": "https://kalshi.com/markets/senateia"
    },
-   "p_market": 0.3711,
-   "p_final": 0.525,
+   "p_market": 0.3838,
+   "p_final": 0.5239,
    "sentiment": null,
    "headlines": [
     {
@@ -1000,7 +1000,7 @@
      "population": "lv",
      "margin": 1.0,
      "adjusted": 1.0,
-     "weight": 0.122,
+     "weight": 0.117,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-ia-poll-toplines.html",
@@ -1027,7 +1027,7 @@
      "population": "lv",
      "margin": 5.0,
      "adjusted": 3.6,
-     "weight": 0.151,
+     "weight": 0.144,
      "tier": "538 2.7/3",
      "partisan": null,
      "url": "",
@@ -1056,7 +1056,7 @@
      "population": "lv",
      "margin": 1.0,
      "adjusted": 1.0,
-     "weight": 0.087,
+     "weight": 0.082,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -1085,7 +1085,7 @@
      "population": "lv",
      "margin": -2.0,
      "adjusted": -0.2,
-     "weight": 0.057,
+     "weight": 0.054,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "https://www.grayhouse.com/post/grayhouse-poll-hinson-leads-in-iowa-by-2",
@@ -1117,7 +1117,7 @@
      "population": "lv",
      "margin": -1.0,
      "adjusted": 0.8,
-     "weight": 0.033,
+     "weight": 0.032,
      "tier": "Manual B",
      "partisan": "REP",
      "url": "",
@@ -1146,7 +1146,7 @@
      "population": "lv",
      "margin": 1.0,
      "adjusted": 1.4,
-     "weight": 0.12,
+     "weight": 0.114,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -1175,7 +1175,7 @@
      "population": "lv",
      "margin": -2.0,
      "adjusted": 1.2,
-     "weight": 0.022,
+     "weight": 0.021,
      "tier": "538 1.1/3",
      "partisan": "REP",
      "url": "https://battlegrounds.coefficient.org/ia/",
@@ -1207,7 +1207,7 @@
      "population": "lv",
      "margin": 2.0,
      "adjusted": 1.8,
-     "weight": 0.059,
+     "weight": 0.056,
      "tier": "538 2.7/3",
      "partisan": null,
      "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
@@ -1239,7 +1239,7 @@
      "population": "lv",
      "margin": -2.0,
      "adjusted": 0.5,
-     "weight": 0.057,
+     "weight": 0.054,
      "tier": "538 2.0/3",
      "partisan": null,
      "url": "https://insideradvantage.com/insideradvantage-senate-surveys-mi-el-sayed-47-rogers-46-ia-hinson-47-turek-45-oh-brown-47-husted-44/",
@@ -1267,7 +1267,7 @@
      "population": "lv",
      "margin": -3.0,
      "adjusted": 0.2,
-     "weight": 0.013,
+     "weight": 0.012,
      "tier": "538 1.1/3",
      "partisan": "REP",
      "url": "https://battlegrounds.coefficient.org/ia/",
@@ -1328,7 +1328,7 @@
      "population": "lv",
      "margin": 2.0,
      "adjusted": 1.5,
-     "weight": 0.027,
+     "weight": 0.025,
      "tier": "538 1.3/3",
      "partisan": null,
      "url": "https://www.cookpolitical.com/analysis/survey-research/battleground-district-project/senate-battleground-district-project-october?utm_medium=email_action&utm_source=customer.io",
@@ -1359,7 +1359,7 @@
      "population": "lv",
      "margin": 2.0,
      "adjusted": 1.5,
-     "weight": 0.027,
+     "weight": 0.025,
      "tier": "538 1.3/3",
      "partisan": null,
      "url": "",
@@ -1388,7 +1388,7 @@
      "population": "lv",
      "margin": 1.0,
      "adjusted": 1.4,
-     "weight": 0.061,
+     "weight": 0.058,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_ia_20261006_lv.pdf",
@@ -1416,7 +1416,7 @@
      "population": "lv",
      "margin": -3.0,
      "adjusted": -1.8,
-     "weight": 0.021,
+     "weight": 0.02,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "https://backend.natpublicaffairs.com/media/Iowa_General_Election_Memo_101526.3.pdf",
@@ -1447,7 +1447,7 @@
      "population": "lv",
      "margin": -3.0,
      "adjusted": -1.9,
-     "weight": 0.015,
+     "weight": 0.014,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "",
@@ -1476,7 +1476,7 @@
      "population": "lv",
      "margin": -1.0,
      "adjusted": 0.1,
-     "weight": 0.015,
+     "weight": 0.014,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "",
@@ -1505,7 +1505,7 @@
      "population": "lv",
      "margin": 3.0,
      "adjusted": 1.7,
-     "weight": 0.034,
+     "weight": 0.032,
      "tier": "538 2.9/3",
      "partisan": null,
      "url": "https://maristpoll.marist.edu/polls/2026-midterm-elections-in-iowa-october-2026/",
@@ -1533,7 +1533,7 @@
      "population": "rv",
      "margin": 7.0,
      "adjusted": 5.7,
-     "weight": 0.028,
+     "weight": 0.026,
      "tier": "538 2.9/3",
      "partisan": null,
      "url": "",
@@ -1562,7 +1562,7 @@
      "population": "lv",
      "margin": -1.6,
      "adjusted": -0.2,
-     "weight": 0.035,
+     "weight": 0.034,
      "tier": "538 2.9/3",
      "partisan": null,
      "url": "https://docs.google.com/spreadsheets/d/1mKToIlrAwY0ehEA60PVFemP5WjwxsTxN/edit?rtpof=true&sd=true",
@@ -1590,7 +1590,7 @@
    ],
    "n_polls": 32,
    "wikipedia": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Iowa",
-   "p_sim": 0.5317,
+   "p_sim": 0.5305,
    "rating": "Empate técnico"
   },
   {
@@ -1612,28 +1612,35 @@
     "structural": -5.69,
     "expert": 0.86,
     "poll_avg": 2.04,
-    "poll_weight": 0.35,
-    "mean": -0.85,
+    "poll_weight": 0.34,
+    "mean": -0.8,
     "race_sd": 4.08,
     "nat_sd": 2.0,
     "total_sd": 4.55,
-    "p_model": 0.426
+    "p_model": 0.4304
    },
    "markets": {
-    "Kalshi": 0.3299
+    "Kalshi": 0.3367
    },
    "market_urls": {
     "Kalshi": "https://kalshi.com/markets/senateak"
    },
-   "p_market": 0.3299,
-   "p_final": 0.4116,
-   "sentiment": null,
+   "p_market": 0.3367,
+   "p_final": 0.4164,
+   "sentiment": {
+    "tone_non_r": 0.03,
+    "tone_r": -0.37,
+    "articles_non_r": null,
+    "articles_r": null,
+    "tone_diff": 0.4,
+    "points": 0.1
+   },
    "headlines": [
     {
-     "title": "Alaska U.S. Senate Election 2026: Latest Polls - The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcEJLeDV1U0FWYjhHM2tyaWJmeTM2TWpqMWROWnVGMnZkazJMODlHQi1ub212SEZYWmdLc2hRT0tPbkhlMGxsNEItNTlIQlVsdUhjTXlwWllNczZ4M3U5dTIycmtSZzJpMFFrTlVQOTRZaDBobFNxeF9PczJCcUFvMHpzVXdvM3Y2RzlZ?oc=5",
-     "source": "The New York Times",
-     "date": "Tue, 08 Dec 2026 21:19:32 GMT"
+     "title": "Democrat Mary Peltola wins Alaska Senate race, defeating Republican Dan Sullivan: AP projects - ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdWZPM0hXbVNVaUQ2RTZ0cDhMNjRfQkY4bzE4VWJBQjFrWGVMTTN3V0hWdTlBT3ItcFV1NVlUWWt1TXVlRlNySllrQnZta29pTnNTNGh0NzdsWTIyd2MzQlVNclQ1TWF3WGNLMHlZbGJJa004NlhEUTkwOTFRTTEtQVlYRDAzd0NpZnRhZEdjTk9fZkt5MnVjb2RFXzg3MDZjYjZMcVRB0gGrAUFVX3lxTE52ZG9SaEt6bU95dUpRWDZXOENZZjVNeVN0cWVSYnhObEhDN3RTUUxmY2otYW8zZkZ1anhTNXRWdkh3bkNTcHpGNHpYMHhtcXlzNk9oYVR0X1VSakpxZGxZcHhwb2NIZW5PbmNlRU5SS3JWMVdjRkpxVjU5c0JrczkydnE4MmpEbkhGaGRyVzJaOE5NdmoxZXJsbnJ3VGk3S0RiWVcyekNfUktzNA?oc=5",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "date": "Fri, 11 Dec 2026 12:19:47 GMT"
     },
     {
      "title": "Alaska’s new Democratic governor sworn in, thwarting ploy to block Senate win - Democracy Docket",
@@ -1782,7 +1789,7 @@
      "population": "lv",
      "margin": 2.0,
      "adjusted": 2.0,
-     "weight": 0.103,
+     "weight": 0.098,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-ak-poll-toplines.html",
@@ -1809,7 +1816,7 @@
      "population": "lv",
      "margin": 2.0,
      "adjusted": 2.1,
-     "weight": 0.047,
+     "weight": 0.045,
      "tier": "538 2.6/3",
      "partisan": null,
      "url": "https://www.dataforprogress.org/blog/2026/10/20/every-statewide-race-in-alaska-is-close-as-7-in-10-voters-worry-about-affording-gas-and-food",
@@ -1863,7 +1870,7 @@
      "population": "lv",
      "margin": -0.6,
      "adjusted": 3.8,
-     "weight": 0.019,
+     "weight": 0.018,
      "tier": "Manual B",
      "partisan": null,
      "url": "https://quantusinsights.org/polling/f/quantus-insights-survey-sullivan-peltola-deadlocked-in-alaska",
@@ -1890,7 +1897,7 @@
      "population": "lv",
      "margin": -3.0,
      "adjusted": 0.2,
-     "weight": 0.008,
+     "weight": 0.007,
      "tier": "538 1.1/3",
      "partisan": null,
      "url": "https://battlegrounds.coefficient.org/ak/",
@@ -1913,7 +1920,7 @@
    ],
    "n_polls": 5,
    "wikipedia": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Alaska",
-   "p_sim": 0.4023,
+   "p_sim": 0.4076,
    "rating": "Empate técnico"
   },
   {
@@ -1934,13 +1941,13 @@
     "prior": -4.06,
     "structural": -8.69,
     "expert": 0.57,
-    "poll_avg": 4.51,
+    "poll_avg": 4.5,
     "poll_weight": 0.77,
-    "mean": 2.58,
+    "mean": 2.49,
     "race_sd": 3.32,
     "nat_sd": 2.0,
     "total_sd": 3.87,
-    "p_model": 0.7472
+    "p_model": 0.7403
    },
    "markets": {
     "Kalshi": 0.24
@@ -1949,20 +1956,20 @@
     "Kalshi": "https://kalshi.com/markets/senateks"
    },
    "p_market": 0.24,
-   "p_final": 0.6711,
+   "p_final": 0.6652,
    "sentiment": null,
    "headlines": [
+    {
+     "title": "November 3, 2026 Election Results: Adam Hamilton defeats U.S. Sen. Roger Marshall - KMBC",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU3VPVzZsd3dOU2FYZjZJeU9XMzZGNGdqTnhNYm45REEyWFdOVDRyUUFNWE0zX0lKazJNYnlsNUNpTTN2YmNIdDNSa3V2T2I0TU9ESGIyazQ1LU9xazdIX0VnTnRkRVdHb2lHelV5d1JETkxmckpidElXekJBa2NaS2pUdG5DQkwtYWdnanFXd1hlc3oxVzE4Ylpn?oc=5",
+     "source": "KMBC",
+     "date": "Fri, 11 Dec 2026 18:53:00 GMT"
+    },
     {
      "title": "Roger Marshall checks out early, tells Kansans take problems elsewhere | Opinion - Wichita Eagle",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNnd4S0preEowck42TkNwWXdPeWJUY3ZrcmZnSEtNZ1RkRTRrZnV6TWQ3RWE5R2s4OEYzMmVSUXlObDdTeF95RGlSNGZuMksyTFVpeVhCX252Skt5c0VpSmRmMWVlUkJRZU93VERER0dheS1XTzhSYTRMS1ZUSy01UlBaMk9uTUd0TGfSAYoBQVVfeXFMTzhYdGdlYWo2aERFTjEwZW5Lel9nZHpJdGI3bnVEWXh2UHpxOF85VFQ1MFVBbUJycWlHQTBxS0VXVHlBZTRod2NfMHlxU3NIWFkyQzhBQ2xfQnlSWm12Q05xYXVLd25qenlXYjRPU1BPZ2JuNFBobHd0SlY2R1N1dmVSc3dGSktxaXVR?oc=5",
      "source": "Wichita Eagle",
      "date": "Thu, 10 Dec 2026 10:21:00 GMT"
-    },
-    {
-     "title": "Kansas U.S. Senate Election 2026: Latest Polls - The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLXRTVkhNUnBRUTBFcnJxcVp1U2JGUE0wQmVlUWwxQ1hnajFRVXRWeDVwM1lYek5fUHAwenNBenpfUE93dlExakpyTGI0X2ZwUk9LRnZSRGJTNVI3aTF0aGx0Q1A4YUZiSGh6TkszUTRZMnFEZkZFOTNFWklIREladGNlcURhTmVCZUxF?oc=5",
-     "source": "The New York Times",
-     "date": "Tue, 08 Dec 2026 21:21:35 GMT"
     },
     {
      "title": "Newly elected Adam Hamilton of Kansas seeks 'some positive change' in US Senate - News From The States",
@@ -2105,7 +2112,7 @@
      "population": "lv",
      "margin": 5.0,
      "adjusted": 5.0,
-     "weight": 0.125,
+     "weight": 0.119,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-ks-poll-toplines.html",
@@ -2136,7 +2143,7 @@
      "population": "lv",
      "margin": 7.0,
      "adjusted": 6.5,
-     "weight": 0.09,
+     "weight": 0.086,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states",
@@ -2164,7 +2171,7 @@
      "population": "lv",
      "margin": 7.0,
      "adjusted": 5.6,
-     "weight": 0.195,
+     "weight": 0.186,
      "tier": "538 2.7/3",
      "partisan": null,
      "url": "",
@@ -2193,7 +2200,7 @@
      "population": "lv",
      "margin": 5.0,
      "adjusted": 5.0,
-     "weight": 0.088,
+     "weight": 0.084,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -2222,7 +2229,7 @@
      "population": "lv",
      "margin": 1.0,
      "adjusted": 1.4,
-     "weight": 0.122,
+     "weight": 0.117,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -2251,7 +2258,7 @@
      "population": "lv",
      "margin": 2.4,
      "adjusted": 3.8,
-     "weight": 0.067,
+     "weight": 0.064,
      "tier": "538 2.9/3",
      "partisan": null,
      "url": "https://emersoncollegepolling.com/october-2026-kansas-poll-hamilton-maintains-edge-over-marshall/",
@@ -2283,7 +2290,7 @@
      "population": "lv",
      "margin": 4.0,
      "adjusted": 5.4,
-     "weight": 0.06,
+     "weight": 0.058,
      "tier": "538 2.9/3",
      "partisan": null,
      "url": "",
@@ -2312,7 +2319,7 @@
      "population": "lv",
      "margin": 4.0,
      "adjusted": 3.8,
-     "weight": 0.095,
+     "weight": 0.09,
      "tier": "538 2.8/3",
      "partisan": null,
      "url": "https://www.cnn.com/2026/10/29/politics/cnn-polls-michigan-maine-texas-kansas-senate-races-midterms-vis",
@@ -2339,7 +2346,7 @@
      "population": "lv",
      "margin": 9.0,
      "adjusted": 8.6,
-     "weight": 0.101,
+     "weight": 0.096,
      "tier": "538 2.7/3",
      "partisan": null,
      "url": "https://www.washingtonpost.com/politics/2026/10/30/we-polled-kansas-democrats-wanted-talk-republicans-not-so-much/",
@@ -2371,7 +2378,7 @@
      "population": "lv",
      "margin": 4.0,
      "adjusted": 3.8,
-     "weight": 0.087,
+     "weight": 0.083,
      "tier": "538 2.4/3",
      "partisan": null,
      "url": "",
@@ -2400,7 +2407,7 @@
      "population": "lv",
      "margin": -1.0,
      "adjusted": -0.1,
-     "weight": 0.025,
+     "weight": 0.024,
      "tier": "Sin calificación",
      "partisan": "DEM",
      "url": "",
@@ -2429,7 +2436,7 @@
      "population": "lv",
      "margin": -1.0,
      "adjusted": 1.5,
-     "weight": 0.038,
+     "weight": 0.037,
      "tier": "538 2.0/3",
      "partisan": null,
      "url": "https://insideradvantage.com/insideradvantage-senate-surveys-texas-paxton-49-talarico-48-kansas-marshall-48-hamilton-47-maine-jackson-49-collins-47/",
@@ -2457,7 +2464,7 @@
      "population": "lv",
      "margin": 1.0,
      "adjusted": 3.5,
-     "weight": 0.014,
+     "weight": 0.013,
      "tier": "538 2.0/3",
      "partisan": "REP",
      "url": "",
@@ -2515,7 +2522,7 @@
      "population": "lv",
      "margin": 3.0,
      "adjusted": 3.4,
-     "weight": 0.037,
+     "weight": 0.035,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -2544,7 +2551,7 @@
      "population": "lv",
      "margin": 0.0,
      "adjusted": 2.5,
-     "weight": 0.008,
+     "weight": 0.007,
      "tier": "538 0.7/3",
      "partisan": "REP",
      "url": "",
@@ -2690,7 +2697,7 @@
    ],
    "n_polls": 21,
    "wikipedia": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Kansas",
-   "p_sim": 0.6865,
+   "p_sim": 0.6795,
    "rating": "Inclinado D"
   },
   {
@@ -2712,25 +2719,19 @@
     "structural": -3.79,
     "expert": 1.54,
     "poll_avg": 3.72,
-    "poll_weight": 0.84,
-    "mean": 2.95,
+    "poll_weight": 0.83,
+    "mean": 2.92,
     "race_sd": 3.16,
     "nat_sd": 2.0,
     "total_sd": 3.74,
-    "p_model": 0.7848
+    "p_model": 0.7823
    },
    "markets": {},
    "market_urls": {},
    "p_market": null,
-   "p_final": 0.7848,
+   "p_final": 0.7823,
    "sentiment": null,
    "headlines": [
-    {
-     "title": "Husted weighs next steps as he prepares to leave US Senate - 10TV",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVUNrN283ZEEzeWRIdnZmVVlOZ0N5VjhXeUdkZWRrQ0JXbFFySVNxdUJvelN6cldVUXlyOXpLN19MTU42bmdXOVJyRzA3aW43bEs5UjlPd2Y2bHNBbjQ4MHZuZlFCLU9hdHBUOFJCcWFpbGJNQkYtWFZxRkZ1UmM5Uk4zbGlJcDVjaHY5Rk9WYV91V2JnZThENEVPNXh3cnk2M29sVG5LbEM2akZGekU5eDZGMURacGRBMjFOYkxOdThRd1RQRFlRMlhMSFd1NjNBbW9KYjY1cmhFRkZYYmNz?oc=5",
-     "source": "10TV",
-     "date": "Sat, 05 Dec 2026 00:27:00 GMT"
-    },
     {
      "title": "As his Senate term nears the end, Jon Husted says he'll miss public service but not Washington's culture - News 5 Cleveland WEWS",
      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZVV1a1hQSGpoWFJRalpPaHhINDN5TXZYUEg1bWgydjhxTlRwd0hmSS1xd1dTVHZGUEVNWVdvQVhjeFZGdGtDcnZXX1hXd1VsMXBuMTRrVS1yMUxsbUxIVGF4SmIyZnpYSVVtYVNRdkdkTk1Rd0J1UERjWGtqakdoTDhhaGVMWUJJQlJicE0zcUVnS3RQWHZYVFVYd2hmeW5pR0hULUxoY04zQWFGSG9qenpwblpTYWc1dkowX0ZXODdBZkpTSTRuNkt6bUpGUzUtR1JGVW9COFFWbjR5TUVDSTZKSmF0UkRwbDVTV1FReTluZw?oc=5",
@@ -2738,10 +2739,10 @@
      "date": "Wed, 09 Dec 2026 19:20:55 GMT"
     },
     {
-     "title": "The senator who beat Sherrod Brown now wants to beat him again — and he's already planning how - Cleveland.com",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeGtwTDZybmROWlFqaGhuREJHbXg3dlVmWFVVcDRpU1NJTW12bVV1Sml0cFJTRlFTVmYyMkd3czN1dnB3UXQ3MVAyRnVnSE10LUxYYUJScV9fS2d4b2hlTy14XzhrLWk5MGpTTVlxSlNZYzk2UkhsUW1uRVpQMDZ2RlRFZkNYRWZEaWYxQ000akJ3LV9LcmswNWZiLTBRbGg2OEtjOVBhUkxjRVVieWtwUjR1cXc3b2lCMHpSaXpnLWgxZk00Q3ZobmtyZkdBWXVWM0VEM2F3?oc=5",
+     "title": "Jon Husted’s Senate run ends Dec. 15. What comes next? - Cleveland.com",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ2VsaGtPUFpQajVlVy16MFJib1JCSGRwSHNiQkNSWGlEc1BpM0F0d201TENCSEt3clR2eXNNemlYOHZaSU94Ujl1R1pXZ0RvMXVPeVIyMjBNVHJmT0xUTjMxZFJUWXJ0WUVwb2cyRkRmNmFCdkdUNHNReVNaU0x3dTZ1MUtqdHFxd2xvTkFlMEFiUHRObDhDajBR0gGuAUFVX3lxTE1XTnZaV01RNUN3aU1ZS2FPQlJ4NjRHazVWYnhJODJ6Q3JOMUk3LTZGZk5YT21jNWwya3ZVQTRjcl8wZlNxRE00VzFNOTNYeFNLejhkXzQwb3BTRFJ1WjNzd1J2TFhZdnRMWHNvempaWmJBbVVubGNXRkc3bDE2QURzRHlWYm5FVk4xWTVSNmk4dG5nX3pzeGczRXl1eHhGdmhSdnNyUW9TOHllS0wzZw?oc=5",
      "source": "Cleveland.com",
-     "date": "Tue, 08 Dec 2026 18:08:00 GMT"
+     "date": "Fri, 11 Dec 2026 17:41:00 GMT"
     },
     {
      "title": "The Autopsy: Ohio - The Intersection | Patrick Ruffini",
@@ -2750,10 +2751,16 @@
      "date": "Wed, 09 Dec 2026 15:24:27 GMT"
     },
     {
-     "title": "Jon Husted’s Senate run ends Dec. 15. What comes next? - Cleveland.com",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ2VsaGtPUFpQajVlVy16MFJib1JCSGRwSHNiQkNSWGlEc1BpM0F0d201TENCSEt3clR2eXNNemlYOHZaSU94Ujl1R1pXZ0RvMXVPeVIyMjBNVHJmT0xUTjMxZFJUWXJ0WUVwb2cyRkRmNmFCdkdUNHNReVNaU0x3dTZ1MUtqdHFxd2xvTkFlMEFiUHRObDhDajBR0gGuAUFVX3lxTE1XTnZaV01RNUN3aU1ZS2FPQlJ4NjRHazVWYnhJODJ6Q3JOMUk3LTZGZk5YT21jNWwya3ZVQTRjcl8wZlNxRE00VzFNOTNYeFNLejhkXzQwb3BTRFJ1WjNzd1J2TFhZdnRMWHNvempaWmJBbVVubGNXRkc3bDE2QURzRHlWYm5FVk4xWTVSNmk4dG5nX3pzeGczRXl1eHhGdmhSdnNyUW9TOHllS0wzZw?oc=5",
-     "source": "Cleveland.com",
-     "date": "Fri, 11 Dec 2026 17:41:00 GMT"
+     "title": "Bernie Moreno’s frosty relationship with Sherrod Brown shows no signs of thawing - Washington Examiner",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcVBvXzkxaDk0ZGFydGpaakNLa3RvVWdwUjhxbE1BcmdwaW1pLWlxeFNoRl9nbTVOSll5Zi01cmFEOHVjTVBVRUNsZ2pENW1RdzEwcUlib2VJNE80OVYwVzd1a3lsZVFoNVNHZHRab1hjbTBUN2tscjhIa1ZQSk96UGFaQkY1U182S0NVRG5UbVF3cWIwaDVjdmNOWi1GcGJRbmJPcklpeThIYTJU?oc=5",
+     "source": "Washington Examiner",
+     "date": "Tue, 08 Dec 2026 11:00:00 GMT"
+    },
+    {
+     "title": "Ohio GOP Sen. Moreno to meet 2024 opponent and new Sen.-elect Sherrod Brown for first time next week - Washington Times",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY1lQUm1wUTV5WEdGV2FUaEdWY0dkNGRnVWhfWDM4bXJod2dkTWplQVNMcEJyYnBJVWFrUHBySExIb1RmS1pRdkhPT3oyS2FTaUlOVEdVSXhla1A5TE51LVdsM0ttWFZqbndaQXZMUzJEdXRIVnRkYTI5Wkw0WUllcG82MDZiM19pWllsRGdQVXE3cEw2cUF2WVRnX0NwVDBLXzJtWWFMRjVoa1pKX0NMT0p0ekNWSW8?oc=5",
+     "source": "Washington Times",
+     "date": "Fri, 11 Dec 2026 20:20:00 GMT"
     }
    ],
    "money": [],
@@ -2878,7 +2885,7 @@
      "population": "lv",
      "margin": 5.0,
      "adjusted": 5.0,
-     "weight": 0.123,
+     "weight": 0.118,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-oh-poll-toplines.html",
@@ -2905,7 +2912,7 @@
      "population": "lv",
      "margin": 4.0,
      "adjusted": 3.5,
-     "weight": 0.082,
+     "weight": 0.078,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states",
@@ -2933,7 +2940,7 @@
      "population": "lv",
      "margin": -2.0,
      "adjusted": -0.6,
-     "weight": 0.138,
+     "weight": 0.131,
      "tier": "538 2.9/3",
      "partisan": null,
      "url": "",
@@ -2962,7 +2969,7 @@
      "population": "lv",
      "margin": 2.0,
      "adjusted": 4.5,
-     "weight": 0.026,
+     "weight": 0.024,
      "tier": "538 0.7/3",
      "partisan": "REP",
      "url": "",
@@ -2991,7 +2998,7 @@
      "population": "lv",
      "margin": 2.0,
      "adjusted": 3.0,
-     "weight": 0.073,
+     "weight": 0.07,
      "tier": "Manual B",
      "partisan": null,
      "url": "",
@@ -3020,7 +3027,7 @@
      "population": "lv",
      "margin": 1.0,
      "adjusted": 1.5,
-     "weight": 0.075,
+     "weight": 0.071,
      "tier": "538 2.1/3",
      "partisan": null,
      "url": "",
@@ -3049,7 +3056,7 @@
      "population": "lv",
      "margin": 7.0,
      "adjusted": 5.6,
-     "weight": 0.184,
+     "weight": 0.175,
      "tier": "538 2.7/3",
      "partisan": null,
      "url": "",
@@ -3078,7 +3085,7 @@
      "population": "lv",
      "margin": 5.0,
      "adjusted": 5.0,
-     "weight": 0.087,
+     "weight": 0.083,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -3107,7 +3114,7 @@
      "population": "lv",
      "margin": 0.0,
      "adjusted": 1.8,
-     "weight": 0.03,
+     "weight": 0.029,
      "tier": "Manual B",
      "partisan": "REP",
      "url": "",
@@ -3136,7 +3143,7 @@
      "population": "lv",
      "margin": 0.0,
      "adjusted": 0.7,
-     "weight": 0.03,
+     "weight": 0.028,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "",
@@ -3165,7 +3172,7 @@
      "population": "lv",
      "margin": 2.0,
      "adjusted": 4.5,
-     "weight": 0.031,
+     "weight": 0.03,
      "tier": "538 2.0/3",
      "partisan": "REP",
      "url": "",
@@ -3194,7 +3201,7 @@
      "population": "lv",
      "margin": 2.0,
      "adjusted": 2.4,
-     "weight": 0.122,
+     "weight": 0.116,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -3223,7 +3230,7 @@
      "population": "lv",
      "margin": 3.0,
      "adjusted": 2.8,
-     "weight": 0.053,
+     "weight": 0.05,
      "tier": "538 2.9/3",
      "partisan": null,
      "url": "",
@@ -3252,7 +3259,7 @@
      "population": "lv",
      "margin": 4.0,
      "adjusted": -1.6,
-     "weight": 0.021,
+     "weight": 0.02,
      "tier": "538 1.1/3",
      "partisan": "DEM",
      "url": "https://concordpublicopinionpartners.org/polls/ohio-ge-2026-oct",
@@ -3280,7 +3287,7 @@
      "population": "lv",
      "margin": 0.0,
      "adjusted": -0.2,
-     "weight": 0.066,
+     "weight": 0.063,
      "tier": "538 2.7/3",
      "partisan": null,
      "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
@@ -3316,7 +3323,7 @@
      "population": "lv",
      "margin": 3.0,
      "adjusted": 3.9,
-     "weight": 0.038,
+     "weight": 0.037,
      "tier": "Sin calificación",
      "partisan": "DEM",
      "url": "",
@@ -3345,7 +3352,7 @@
      "population": "lv",
      "margin": 3.0,
      "adjusted": 5.5,
-     "weight": 0.047,
+     "weight": 0.044,
      "tier": "538 2.0/3",
      "partisan": null,
      "url": "https://insideradvantage.com/insideradvantage-senate-surveys-mi-el-sayed-47-rogers-46-ia-hinson-47-turek-45-oh-brown-47-husted-44/",
@@ -3373,7 +3380,7 @@
      "population": "lv",
      "margin": 3.9,
      "adjusted": 4.2,
-     "weight": 0.028,
+     "weight": 0.027,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "https://cdn.votehub.com/pdfs/VoteHub_Verasight_Oct_2026_Ohio_Report_D1CB7735.pdf",
@@ -3408,7 +3415,7 @@
      "population": "lv",
      "margin": 4.0,
      "adjusted": 4.4,
-     "weight": 0.028,
+     "weight": 0.027,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "",
@@ -3437,7 +3444,7 @@
      "population": "lv",
      "margin": 5.0,
      "adjusted": 5.4,
-     "weight": 0.073,
+     "weight": 0.069,
      "tier": "538 2.8/3",
      "partisan": null,
      "url": "https://www.foxnews.com/politics/fox-news-poll-gender-gap-pocketbook-pain-shape-ohio-senate-race",
@@ -3461,7 +3468,7 @@
    ],
    "n_polls": 41,
    "wikipedia": "https://en.wikipedia.org/wiki/2026_United_States_Senate_special_election_in_Ohio",
-   "p_sim": 0.8061,
+   "p_sim": 0.8034,
    "rating": "Inclinado D"
   },
   {
@@ -3482,32 +3489,20 @@
     "prior": -1.09,
     "structural": -4.29,
     "expert": 2.11,
-    "poll_avg": 4.26,
-    "poll_weight": 0.88,
-    "mean": 3.61,
+    "poll_avg": 4.25,
+    "poll_weight": 0.87,
+    "mean": 3.58,
     "race_sd": 3.11,
     "nat_sd": 2.0,
     "total_sd": 3.7,
-    "p_model": 0.8357
+    "p_model": 0.8332
    },
    "markets": {},
    "market_urls": {},
    "p_market": null,
-   "p_final": 0.8357,
+   "p_final": 0.8332,
    "sentiment": null,
    "headlines": [
-    {
-     "title": "Texas U.S. Senate Election Live Results 2026 - AP News",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00Vmo1MHN0Sm5aUkpnYzhncG9scWdWS3pjUS13YzdBSlBlRlRYUDdMUWg3Ry04Y3QxSzNWU3I0QXFVTGtDX0dBbFU4UV9MN2ItSnR0dEROaExzdFV6eXdlYTF1U1NSNmZnbHJQOTlULVBFZXljMHc?oc=5",
-     "source": "AP News",
-     "date": "Wed, 09 Dec 2026 08:00:00 GMT"
-    },
-    {
-     "title": "Trump and Paxton attack Texas Senate candidate Talarico for absence from the campaign trail - ABC News - Breaking News, Latest News and Videos",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVGlUZlFrbnBNSGVINWRvajE4UkFhbDBWbi1JTnZyWUdGSzNYV214TFF0RVZNSnNhdkVEQ3ZRbjNOWmZ4b19Rc1dUbjJOV2x5U2NVYkZpVjJsY3ZGODF4N2gtZEkwblNvZFBqcHhYWDdtZUNzd1V3OHlNUTJHeHZ2VW1pcnRBSmRTdTZtOWZsLWE5VUdPVl9JeENPZERWOGpIUUZRR1hRM0ZaNEHSAbABQVVfeXFMTTVsclpzdmJJenRIUm80WmQ1VXZQWEY0ZEpHeGxUVXVjREVrejR1Y1J1X2RCY1FpbnRzZjVEa29sWGF2UWY5amhhOTh2SGt5VTlHX3cwV2laNkZ4N1duZENxcEF1U1RpajMyNzZ4WWd4Z3M1Y3NFajloNVp4X2VXZE81SldKX3hPcjBCbDBMZFlnTUlWNWhtdnRFNEwwLWg4WHhFSktIM01mUmJmencwa3U?oc=5",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "date": "Fri, 11 Dec 2026 00:13:08 GMT"
-    },
     {
      "title": "Is James Talarico Built for This? - Texas Monthly",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbjd0ZWRXa2o3ZE1nOXBjWUVKQ2hJb2RWellFUEtXenAzUXNGeXlTbmltdDVRcTNRemUwblhzQnotMEdxaWZod1VTY2xabmZrWmR3WTFuWDQ2b0RQNDhKTjdPSW5FM0E3LU5mU3N1dGJETG95eW5IdTk5dG9TZklPUGJSTzJPc1E?oc=5",
@@ -3525,6 +3520,18 @@
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQzdPZ0FmQV85ZExia3ZIMTQ4SXlOQ0kwTFFsUEZONlJWaTAyWE1XN1NRS1lLeklVT3g3QmNxY0gwdklWaGRJMHB0SUVRTXA0TnVhZzBwakhzZWVMVEV4OE5hSzU4WnhZTF83V1Y2azFMUzFKWHp2ajZaOExIZ3pmRmJSQXkwaDFsZlJYR1dESXRtM1E2cVdmcEhaUlBWbTQw?oc=5",
      "source": "The Texas Tribune",
      "date": "Tue, 08 Dec 2026 11:00:00 GMT"
+    },
+    {
+     "title": "In attacking Talarico for campaign absence, Trump calls for debate that Paxton has avoided - Denton Record-Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdTVBY0JtUWdxRmZNYS1UMTZpWnkxOXJ0X3hwRXhoMVdLUXgxamZ1OHRJc2V2TUVGSkg3bzJIdDdQRkZudVRCcTZYTGtnQS03dE1vbU1wWDBfM2NEWXR2eGRuQVhQb1BjZ2pqN2dlTnROVHhIZzZqZmxlRW1VOHF5U3F6YkVWS3BMNUtPVTE0cl9WZnIyYW9YNS05WW04bFlsREJ1amlRQ2FSeUtJMjZUX1dEb1ZGNEVHbWVROUlic20zTjFKbHE2N1Bfb29LMUNhRGdSWEJMVzRlMzBjTmNXUFNwTjRpLTdGTHAybnI1eVVOeWhnTDNpdnZERzl4Xy16?oc=5",
+     "source": "Denton Record-Chronicle",
+     "date": "Tue, 08 Dec 2026 08:00:00 GMT"
+    },
+    {
+     "title": "Live general election results for key U.S. races - Austin American-Statesman",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORkx3UnBlMzRaR3RnOWlUaWVieFBhekJPMmF2Q3EyNU5ibGRjTU9pd05VUmVad1hfWjJ6VWJMRHo4Y3BDa3JSNUNlYnU1NERqeFpybEk5ZUgwa09DSExxV05rZ1JMT2RfUVc2b1d0RVRvOFZPM3Vmei1uUDFtLVRrcmdtSQ?oc=5",
+     "source": "Austin American-Statesman",
+     "date": "Thu, 10 Dec 2026 08:00:00 GMT"
     }
    ],
    "money": [],
@@ -3654,7 +3661,7 @@
      "population": "lv",
      "margin": 3.0,
      "adjusted": 3.5,
-     "weight": 0.079,
+     "weight": 0.075,
      "tier": "538 2.1/3",
      "partisan": null,
      "url": "",
@@ -3683,7 +3690,7 @@
      "population": "lv",
      "margin": 7.0,
      "adjusted": 7.0,
-     "weight": 0.161,
+     "weight": 0.153,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-tx-poll-toplines.html",
@@ -3710,7 +3717,7 @@
      "population": "lv",
      "margin": 0.0,
      "adjusted": 2.5,
-     "weight": 0.021,
+     "weight": 0.02,
      "tier": "538 0.7/3",
      "partisan": "REP",
      "url": "",
@@ -3739,7 +3746,7 @@
      "population": "lv",
      "margin": 2.0,
      "adjusted": 3.4,
-     "weight": 0.058,
+     "weight": 0.055,
      "tier": "538 2.9/3",
      "partisan": null,
      "url": "",
@@ -3768,7 +3775,7 @@
      "population": "lv",
      "margin": 6.0,
      "adjusted": 7.0,
-     "weight": 0.075,
+     "weight": 0.071,
      "tier": "Manual B",
      "partisan": null,
      "url": "",
@@ -3797,7 +3804,7 @@
      "population": "lv",
      "margin": 6.0,
      "adjusted": 4.6,
-     "weight": 0.177,
+     "weight": 0.169,
      "tier": "538 2.7/3",
      "partisan": null,
      "url": "",
@@ -3826,7 +3833,7 @@
      "population": "lv",
      "margin": 7.0,
      "adjusted": 7.0,
-     "weight": 0.114,
+     "weight": 0.108,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -3855,7 +3862,7 @@
      "population": "lv",
      "margin": 3.0,
      "adjusted": 3.2,
-     "weight": 0.06,
+     "weight": 0.057,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "",
@@ -3884,7 +3891,7 @@
      "population": "lv",
      "margin": 4.0,
      "adjusted": 4.4,
-     "weight": 0.101,
+     "weight": 0.096,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -3913,7 +3920,7 @@
      "population": "lv",
      "margin": 4.2,
      "adjusted": 4.9,
-     "weight": 0.023,
+     "weight": 0.022,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "https://www.activote.net/polls/2026/tx-u-s-senate/",
@@ -3941,7 +3948,7 @@
      "population": "lv",
      "margin": -1.0,
      "adjusted": 3.4,
-     "weight": 0.074,
+     "weight": 0.071,
      "tier": "Manual B",
      "partisan": null,
      "url": "https://quantusinsights.org/polling/f/texas-survey-paxton-up-one-abbott-ahead-by-five",
@@ -3969,7 +3976,7 @@
      "population": "lv",
      "margin": 6.0,
      "adjusted": 5.8,
-     "weight": 0.105,
+     "weight": 0.1,
      "tier": "538 2.8/3",
      "partisan": null,
      "url": "https://www.cnn.com/2026/10/29/politics/cnn-polls-michigan-maine-texas-kansas-senate-races-midterms-vis",
@@ -3996,7 +4003,7 @@
      "population": "lv",
      "margin": 3.0,
      "adjusted": 3.2,
-     "weight": 0.048,
+     "weight": 0.046,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "https://drive.google.com/file/d/1UACnmnM84Dd1hU0l6iqHNgXkyh5oCelO/view",
@@ -4024,7 +4031,7 @@
      "population": "lv",
      "margin": 6.0,
      "adjusted": 5.8,
-     "weight": 0.096,
+     "weight": 0.091,
      "tier": "538 2.4/3",
      "partisan": null,
      "url": "",
@@ -4053,7 +4060,7 @@
      "population": "lv",
      "margin": 4.0,
      "adjusted": 4.1,
-     "weight": 0.04,
+     "weight": 0.038,
      "tier": "538 2.6/3",
      "partisan": "DEM",
      "url": "",
@@ -4082,7 +4089,7 @@
      "population": "rv",
      "margin": 8.0,
      "adjusted": 7.2,
-     "weight": 0.046,
+     "weight": 0.044,
      "tier": "Manual A",
      "partisan": "DEM",
      "url": "",
@@ -4111,7 +4118,7 @@
      "population": "lv",
      "margin": 2.0,
      "adjusted": 2.9,
-     "weight": 0.109,
+     "weight": 0.104,
      "tier": "Manual A",
      "partisan": null,
      "url": "https://www.jordanresearchcenter.org/publications/tsuoct2026-txelections-statewide2026",
@@ -4171,7 +4178,7 @@
      "population": "rv",
      "margin": 5.0,
      "adjusted": 5.4,
-     "weight": 0.042,
+     "weight": 0.04,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "https://www.univision.com/noticias/politica/poll-univision-texas-latinos",
@@ -4198,7 +4205,7 @@
      "population": "lv",
      "margin": 0.0,
      "adjusted": 1.8,
-     "weight": 0.042,
+     "weight": 0.04,
      "tier": "Manual B",
      "partisan": null,
      "url": "",
@@ -4223,7 +4230,7 @@
    ],
    "n_polls": 63,
    "wikipedia": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Texas",
-   "p_sim": 0.8541,
+   "p_sim": 0.8521,
    "rating": "Inclinado D"
   },
   {
@@ -4245,21 +4252,21 @@
     "structural": -10.39,
     "expert": -2.88,
     "poll_avg": -0.26,
-    "poll_weight": 0.4,
-    "mean": -4.12,
+    "poll_weight": 0.38,
+    "mean": -4.19,
     "race_sd": 3.91,
     "nat_sd": 2.0,
     "total_sd": 4.39,
-    "p_model": 0.1743
+    "p_model": 0.17
    },
    "markets": {
-    "Kalshi": 0.2447
+    "Kalshi": 0.3039
    },
    "market_urls": {
     "Kalshi": "https://kalshi.com/markets/senatesc"
    },
-   "p_market": 0.2447,
-   "p_final": 0.1849,
+   "p_market": 0.3039,
+   "p_final": 0.1901,
    "sentiment": null,
    "headlines": [
     {
@@ -4269,28 +4276,28 @@
      "date": "Sat, 05 Dec 2026 17:52:27 GMT"
     },
     {
+     "title": "Sen. Darline Graham bids farewell; Sen.-elect Annie Andrews plans ahead - WYFF",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tbDd3dzg5ZlotNzFkZ1lGQ2h3RlhoOWRoT2ozTWJqcVRYYkJvSXlWSjd2Zlp6Z1haTm1yYWVzdWZkMGNRZU5kTDRxVmJSSmhGS3V6Y2pPc1A5LWZnSjYtbkZGM0xxRUU4SGliSWU0aDVzeU52ckZ4NlVFY2dNb2c?oc=5",
+     "source": "WYFF",
+     "date": "Sat, 12 Dec 2026 01:44:00 GMT"
+    },
+    {
      "title": "Sen. Darline Graham, in farewell address, pushes for bipartisanship - South Carolina Daily Gazette",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb0dKOGZDYms0UzBuTlNaT01CdUVRSTNwNW14RlZhRTJ5N1B4SU0tVU0wSzdHQ3gwcjllMVh5M1R0eUdINlNmbG1UNW9tbXd5eDJiTUR1eVdUT2JLLWUza0RwSHRJbVFSUEZmSlVsOHJJMFdRdkVhTEoxbGdMclk0RURRWFN1cjBQUEZKUl9NZE9YemlwcWZWWWNOZjVDUGJDcXRCVkp3?oc=5",
      "source": "South Carolina Daily Gazette",
      "date": "Fri, 11 Dec 2026 21:28:04 GMT"
     },
     {
-     "title": "South Carolina U.S. Senate Election 2026: Latest Polls - The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdkY4cUNkU3d4TjhlMXVheDVxWVBMQVZ3eDF0V20zbzBsRmpqbm1ETjBKZlFWVFEwbVZmMmM4T0FKUXBMVkNRWk1xTW1nQ093S2ZJTEtxWXB4bkpCWXJVTmZiYklNdjk4WnpYclEzMUVLM0dQQ0tkYW1jc3dqR29mdmVqUVc3UzR1MzN0dS1rLVliMWpUcHc?oc=5",
-     "source": "The New York Times",
-     "date": "Tue, 08 Dec 2026 21:20:02 GMT"
+     "title": "'I hope I've made you proud': Sen. Darline Graham gives Senate farewell address - WCIV",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbHR4cjdWc2VFQzlXb2szTnVFNlRXSWpNRWd1LWxRNWxfcUJWSFZ1Q3J4amF5d3ZfUDFVWFl5S041ZmxNeURvVndSWlJ5QlhPYnBTZU1uVEZpQ0lKZF9vajRlYW5LYVNHakJyOF9BOWtYWlBNd1hyYVNFSFFrT0RUTWE0b0h5WDFpMlVRZUI3ajdwZ3ZKRUEzOHBaUXNHdkV3dTN6aElaOGFNZw?oc=5",
+     "source": "WCIV",
+     "date": "Fri, 11 Dec 2026 21:39:14 GMT"
     },
     {
      "title": "Darline Graham honors late brother in emotional Senate farewell - Hilton Head Island Packet",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSFBBMjRjZ1JGZjllOERhMVRRRE9EdlFhaHZyRnBCNktrNk1GVFd0dHFCN2JNbzEzQ1huZm5JdFU2MGJaVzNTUWpnWWNzQXRMZ1g5Mm42ZUExWnlJS3U3MjRUbHlvVVB5U2NCZmlNU1NFRmNkY25WMm9UWlpMY2VEY29n?oc=5",
      "source": "Hilton Head Island Packet",
      "date": "Fri, 11 Dec 2026 18:27:00 GMT"
-    },
-    {
-     "title": "Annie Andrews to launch state tour in Greenville County | Exclusive - Greenville Online",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY2F2S21yeVRCc2xGajlqdjdpZ21wTEU5RVVfNWlid3NmNDRrSGhUaTR5LW53VGJqRERCSFRNRU43VEtybWdRU3g1MmJueTJqb2tEYU1CdTZveElRMEt4WkhUbi1vT3Z4QWJaYXFGbkdNQzY4VHRWNllzS3FVcjJ4U0hINVpjOXJoZnhpZFAzVERmd2llbW5oUnpLam1rUnRWZUtDaW9qQTdLM0pMY3JETkNSd3QxM3oxTWZlMUVDUEVTQzNRVjFrdVhBaVk2Q0p0TEV5czVqRQ?oc=5",
-     "source": "Greenville Online",
-     "date": "Wed, 09 Dec 2026 20:29:00 GMT"
     }
    ],
    "money": [],
@@ -4404,7 +4411,7 @@
      "population": "lv",
      "margin": 1.6,
      "adjusted": 1.2,
-     "weight": 0.049,
+     "weight": 0.046,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "https://www.fitsnews.com/wp-content/uploads/securepdfs/2026/11/Resonance-final-SC-Poll-Memo-11-02-2026.pdf",
@@ -4431,7 +4438,7 @@
      "population": "lv",
      "margin": -1.0,
      "adjusted": 0.8,
-     "weight": 0.069,
+     "weight": 0.065,
      "tier": "538 1.8/3",
      "partisan": null,
      "url": "https://www.foxcarolina.com/2026/10/26/new-poll-shows-neck-and-neck-senate-race-double-digit-lead-governor-sc-midterms/",
@@ -4466,7 +4473,7 @@
      "population": "lv",
      "margin": -4.0,
      "adjusted": -2.4,
-     "weight": 0.088,
+     "weight": 0.084,
      "tier": "538 2.6/3",
      "partisan": null,
      "url": "https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-finds-graham-leading-andrews-by-four-points",
@@ -4501,7 +4508,7 @@
      "population": "lv",
      "margin": -1.0,
      "adjusted": 1.5,
-     "weight": 0.023,
+     "weight": 0.022,
      "tier": "538 2.0/3",
      "partisan": null,
      "url": "https://insideradvantage.com/insideradvantage-south-carolina-senate-graham-leads-by-one-point/",
@@ -4532,7 +4539,7 @@
    ],
    "n_polls": 4,
    "wikipedia": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_South_Carolina",
-   "p_sim": 0.1693,
+   "p_sim": 0.1735,
    "rating": "Inclinado R"
   },
   {
@@ -4554,17 +4561,17 @@
     "structural": 14.31,
     "expert": 2.57,
     "poll_avg": 4.3,
-    "poll_weight": 0.83,
-    "mean": 5.0,
+    "poll_weight": 0.82,
+    "mean": 5.03,
     "race_sd": 3.18,
     "nat_sd": 2.0,
     "total_sd": 3.76,
-    "p_model": 0.9083
+    "p_model": 0.9096
    },
    "markets": {},
    "market_urls": {},
    "p_market": null,
-   "p_final": 0.9083,
+   "p_final": 0.9096,
    "sentiment": null,
    "headlines": [
     {
@@ -4574,28 +4581,28 @@
      "date": "Fri, 11 Dec 2026 22:46:00 GMT"
     },
     {
-     "title": "How Democrats could replace Graham Platner in Maine Senate race and who might take his place - ABC News - Breaking News, Latest News and Videos",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeU5hUmliZUs5d18yLXZJdGZqZy1GLVBzM2J6dmxxRi1MZTJoWHR4c0dJOEV1ZllUNjAxS19qSng0TmpDdVJERVp1WjUxQzFLc3NfdmExMENJci1FOC03SGl5M3Z2SkViVFJ5a0NCaXZXZnAyb2FZMFdzOVR5Ym50dVg1OTJ0Y2JNbExrLVBCNWRLdThnOHNzRzRIQ2o3dGI4NmlsSWxNVdIBrAFBVV95cUxPOWtfWXdhYmNfblBEam43LW9VUVRXYUNZM09meEo2TS1BMXE4dlRTMWJSTVNYaE42RW9neW9tVk5rTng3Y0VtMmJ2QmszMTdUaVluYlFYblBWc2daUlM4VnNKWHM1NUdKejFQclIyYmlnRkpGOHgtRl9sMlFjUmFEZjhtUEwzRXl1QlFBMjJQcVY1SWRiNXhrNjRuMjJ4MlAzVHZIYjB4LUY5aWxl?oc=5",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "date": "Wed, 09 Dec 2026 17:19:40 GMT"
-    },
-    {
      "title": "Susan Collins, Troy Jackson teams meet to talk transition - The Portland Press Herald",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa3l2UWdxZ0pOV1FwelJCT2NpQTlTVHQ2aW1SVm1VQVZaa05RSW5OUXJVbTNjUG1INlRVNE9WMUxMeUFJRGNrZVRjY3I1NlYzNnE5TUZkcFVQWmxBOXp4ckFIOVB6WUpCdk04cDZwNER2N1ljUUg0dkJ6MjZVV3J2V2V0MjBxeGhoUHM0aHFWTFdnUzZRX0ZnSVNfMXQ?oc=5",
      "source": "The Portland Press Herald",
      "date": "Mon, 07 Dec 2026 22:00:09 GMT"
     },
     {
-     "title": "Maine U.S. Senate Election 2026: Latest Polls - The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVG0tYTZPYnNRdmxPbi1IUXhlZG5aRW1EVXhoVWNyR2MzZTlRQWUtNUhxRkVsNTRoZWhsbXdHblNXMVZPbHFTaHlsVWRlcTNiUEtocGo2TGdOV0czWGppRXVPb2gzSDZXNWZhdHdUQ2NOMHdONlpZTW81T21NU3dwSXB6R05tNWpfc1E?oc=5",
-     "source": "The New York Times",
-     "date": "Tue, 08 Dec 2026 21:19:49 GMT"
-    },
-    {
      "title": "New Poll Shows Jackson with Slight Lead Over Collins in Maine Senate Race - 1019por.com",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQalIzeC0ydnV4WURZQ0VFcUg0NDdWX3p4UW03LXd3ZUdzRVdCVlhoN3JGTDQtcXg0WUdCaUFabnJOOFdKU0EzYzcxU1AyekFuQ1Z6NVhhQ2EwenRtVWxrWWlTbjVxcjluMUdwUUFfeW9idHNVRGh0VzFEMWFJRUVNZWQ5NTc1X21JX3c3TXJETFFyOHBCTFZGR3kwNVQ2U3l3OFN1WUprYUlNUQ?oc=5",
      "source": "1019por.com",
-     "date": "Thu, 10 Dec 2026 22:20:31 GMT"
+     "date": "Fri, 11 Dec 2026 14:32:35 GMT"
+    },
+    {
+     "title": "Troy Jackson, Susan Collins have ‘constructive’ talk on constituent casework - Bangor Daily News",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc2xHc0FKeDhDU3lwRFFPZXpfOHl3UW5DZmowRW1zc2NyU0t3ZjV2WXcxVnF1RUFya2oxelBuaGQzVFVRMEZJNVdGMzg5Z3lzSkRMUmplT09MTTFDUlU0VFAzMEx3anBHbjRWX3BfWW1RaUQ5dC1NQjZwYVg1cWlMV1AzalIwWkdlbUtRUldiN3RETmYxX0Z6Q09LUDVWbUJLZTRxemhYWGw?oc=5",
+     "source": "Bangor Daily News",
+     "date": "Mon, 07 Dec 2026 22:17:31 GMT"
+    },
+    {
+     "title": "FULL INTERVIEW: Senator-Elect Troy Jackson ready for new role on Capitol Hill - fox23maine.com",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTnQ5VDlZamhCRzBUbUxUMXlQMEJaN3lPSi01U21DS1kxS1BNVE1oSGlWZVE2RFBjdHVyaHBuTHNJVkVHZzl4QlBsQVR5X2duMjJ1X3BmTkxkMGpyLU9HQXdybHplRlQ4LTQtRldaRTFRcHFFUzRqS1hEaXRGaHEtTS1aQ1ZhVUN3SmVXdkJZcWV3M3Ntb3lRWm56NDlGcnk3dVIxd0ktVDlySzJrNjhV?oc=5",
+     "source": "fox23maine.com",
+     "date": "Fri, 11 Dec 2026 22:57:20 GMT"
     }
    ],
    "money": [],
@@ -4720,7 +4727,7 @@
      "population": "lv",
      "margin": 3.0,
      "adjusted": 4.8,
-     "weight": 0.037,
+     "weight": 0.035,
      "tier": "Manual B",
      "partisan": "REP",
      "url": "",
@@ -4749,7 +4756,7 @@
      "population": "lv",
      "margin": 6.0,
      "adjusted": 6.0,
-     "weight": 0.087,
+     "weight": 0.083,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-me-poll-toplines.html",
@@ -4776,7 +4783,7 @@
      "population": "lv",
      "margin": 4.0,
      "adjusted": 3.5,
-     "weight": 0.063,
+     "weight": 0.06,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "https://www.survey160.com/methodological-research-blog/survey-160-pre-election-surveys-in-four-states",
@@ -4804,7 +4811,7 @@
      "population": "lv",
      "margin": -2.0,
      "adjusted": -0.6,
-     "weight": 0.111,
+     "weight": 0.105,
      "tier": "538 2.9/3",
      "partisan": null,
      "url": "",
@@ -4833,7 +4840,7 @@
      "population": "lv",
      "margin": 9.0,
      "adjusted": 7.6,
-     "weight": 0.135,
+     "weight": 0.128,
      "tier": "538 2.7/3",
      "partisan": null,
      "url": "",
@@ -4862,7 +4869,7 @@
      "population": "rv",
      "margin": 2.0,
      "adjusted": 1.5,
-     "weight": 0.051,
+     "weight": 0.049,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "",
@@ -4891,7 +4898,7 @@
      "population": "lv",
      "margin": 6.0,
      "adjusted": 6.0,
-     "weight": 0.087,
+     "weight": 0.083,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -4920,7 +4927,7 @@
      "population": "lv",
      "margin": 9.0,
      "adjusted": 10.0,
-     "weight": 0.129,
+     "weight": 0.122,
      "tier": "538 2.6/3",
      "partisan": null,
      "url": "https://scholars.unh.edu/survey_center_polls/1013/",
@@ -4948,7 +4955,7 @@
      "population": "lv",
      "margin": 5.0,
      "adjusted": 5.4,
-     "weight": 0.147,
+     "weight": 0.14,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -4977,7 +4984,7 @@
      "population": "lv",
      "margin": 5.0,
      "adjusted": 5.1,
-     "weight": 0.04,
+     "weight": 0.038,
      "tier": "538 2.6/3",
      "partisan": "DEM",
      "url": "",
@@ -5006,7 +5013,7 @@
      "population": "lv",
      "margin": 4.0,
      "adjusted": 3.8,
-     "weight": 0.092,
+     "weight": 0.087,
      "tier": "538 2.8/3",
      "partisan": null,
      "url": "https://www.cnn.com/2026/10/29/politics/cnn-polls-michigan-maine-texas-kansas-senate-races-midterms-vis",
@@ -5033,7 +5040,7 @@
      "population": "lv",
      "margin": 4.0,
      "adjusted": 3.8,
-     "weight": 0.084,
+     "weight": 0.08,
      "tier": "538 2.4/3",
      "partisan": null,
      "url": "",
@@ -5062,7 +5069,7 @@
      "population": "lv",
      "margin": 2.0,
      "adjusted": 0.7,
-     "weight": 0.078,
+     "weight": 0.074,
      "tier": "538 2.9/3",
      "partisan": null,
      "url": "https://maristpoll.marist.edu/polls/the-midterm-elections-in-maine-october-2026/",
@@ -5090,7 +5097,7 @@
      "population": "rv",
      "margin": 9.0,
      "adjusted": 7.7,
-     "weight": 0.063,
+     "weight": 0.06,
      "tier": "538 2.9/3",
      "partisan": null,
      "url": "",
@@ -5119,7 +5126,7 @@
      "population": "lv",
      "margin": 7.0,
      "adjusted": 6.8,
-     "weight": 0.059,
+     "weight": 0.057,
      "tier": "538 2.7/3",
      "partisan": null,
      "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
@@ -5176,7 +5183,7 @@
      "population": "lv",
      "margin": 0.0,
      "adjusted": 0.4,
-     "weight": 0.075,
+     "weight": 0.071,
      "tier": "538 2.8/3",
      "partisan": null,
      "url": "https://www.foxnews.com/politics/fox-news-poll-nail-biter-maine-senate-race",
@@ -5204,7 +5211,7 @@
      "population": "rv",
      "margin": 2.0,
      "adjusted": 2.4,
-     "weight": 0.064,
+     "weight": 0.061,
      "tier": "538 2.8/3",
      "partisan": null,
      "url": "",
@@ -5233,7 +5240,7 @@
      "population": "lv",
      "margin": 2.0,
      "adjusted": 4.5,
-     "weight": 0.038,
+     "weight": 0.037,
      "tier": "538 2.0/3",
      "partisan": null,
      "url": "https://insideradvantage.com/insideradvantage-senate-surveys-texas-paxton-49-talarico-48-kansas-marshall-48-hamilton-47-maine-jackson-49-collins-47/",
@@ -5261,7 +5268,7 @@
      "population": "lv",
      "margin": 2.0,
      "adjusted": 1.8,
-     "weight": 0.036,
+     "weight": 0.034,
      "tier": "538 2.9/3",
      "partisan": null,
      "url": "",
@@ -5286,7 +5293,7 @@
    ],
    "n_polls": 35,
    "wikipedia": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Maine",
-   "p_sim": 0.9182,
+   "p_sim": 0.919,
    "rating": "Probable D"
   },
   {
@@ -5308,17 +5315,17 @@
     "structural": -16.09,
     "expert": -4.46,
     "poll_avg": -1.71,
-    "poll_weight": 0.58,
-    "mean": -5.3,
+    "poll_weight": 0.57,
+    "mean": -5.41,
     "race_sd": 3.51,
     "nat_sd": 2.0,
     "total_sd": 4.04,
-    "p_model": 0.0945
+    "p_model": 0.0901
    },
    "markets": {},
    "market_urls": {},
    "p_market": null,
-   "p_final": 0.0945,
+   "p_final": 0.0901,
    "sentiment": null,
    "headlines": [
     {
@@ -5328,28 +5335,28 @@
      "date": "Mon, 07 Dec 2026 14:10:10 GMT"
     },
     {
-     "title": "Nebraska U.S. Senate Election 2026: Latest Polls - The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQai04b2VObzBCUm05bjZ0NHNWY1YxbXlPR0t6cktsdkRaeUpRaHVBbzVsc2xILU1fRTNQY0xvT01SalZNQU9LTDQ0bVBLbnF6aGg0VUxXa0hPSG1NdGd5UWZOWUVhUjhqRXdQU2tEWnhIcWNQYm4tNWR1eHotczVvQmFUejZJbTFpR3NCdUhR?oc=5",
-     "source": "The New York Times",
-     "date": "Tue, 08 Dec 2026 21:20:45 GMT"
+     "title": "Our top Nebraska stories of the year: Wildfires, election news and honeybee deaths - Nebraska Public Media",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWWNscTFSelBDTWtZaHItVmwtQ2pwZGRvWGt1V0Z5R2kySkZ6VEc3NndESWQxZkE4T25ncDZSTzYwXy1vaVlRWFNUc09OanpMUTh5NmoxSG91dXpma3VURmVWeVM5Vm0tSHp6d1A4SUVqLXRBUXpWUDQ3WWVvSElFT2JCM3ZzbnlPNElYNFMxSV8yM3JWR3BVeUgwX05YWENCNkloY09nUFhhX0QxZnJFMkNqTUdSb0FPOWZqVmZmcUJabFVKd19yUWVGX0RVTEE1?oc=5",
+     "source": "Nebraska Public Media",
+     "date": "Thu, 10 Dec 2026 21:13:10 GMT"
     },
     {
-     "title": "Nebraska’s $98.7M Senate race was the most expensive election in state history - JournalStar.com",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa3NqZnAwMDgtV1ltcVppaGl1THAwVGlGcXc0Q193UFVnRVZOMlN3enp0UWNVXzByRVBwQ2c5blViTFRJTE1yVkQwTVNnUk5rd0dOdlpHdGtjRHVSSm1LUENIY1pXdlBpWFpvWmM5dFh2cTZMZ0Y2MUl4Y0phRDQ4TXd4b0JSS3AyTDdWQzlaVDlveDdmSjFSX1VreGpia2xiNHdOcVcyUEQ5SDBOVTZONXU3Vy0tZnY0Rmo0VXJlbmc?oc=5",
-     "source": "JournalStar.com",
-     "date": "Wed, 09 Dec 2026 12:05:00 GMT"
+     "title": "Nebraska’s $98.7 million Senate race was the most expensive election in state history - Rapid City Journal",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObVVCQWd3T0NrSElBNTk3SW1xU3ROcTd6c29HUnRBZlZ6X2hCQXFISUd5bjF5YmFNUmtwclp5dU9QeVRNRWVXZHkzYVFLQjRhZnVOTV9xQ2tpU010T3NFNEIxa3psVTRsYmVhU0FHd2ZzS1dlWXdiVko3NVBfc1RKX0h5QWlJU25tQmFEOG5CbUlTc1Y4NVhiRXhXNjFaX3dZSWU0?oc=5",
+     "source": "Rapid City Journal",
+     "date": "Wed, 09 Dec 2026 05:00:00 GMT"
     },
     {
-     "title": "Nebraska’s $98.7 million Senate race was the most expensive election in state history - Omaha World-Herald",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZnNSa0hoVEdkU0NVMjRSemp0Szk2ZldocVVPM2lWMnRmclF4OE9LUml4bm1JUTFPQy1yT1ZXYy1yZ3pZWkFDbUROSFFhWlpHS0lqdFhKVW9qcnBVUTZIM01Ed0pqQjBrU0hRT0dNaGZtNG5sY0tYVkVLcWZXVTAwTTJZbm5PejhnVlhIdEdJQW44MUt4dVFLUURQS3EtUDVqaWlDaE9NRmtlYjg?oc=5",
-     "source": "Omaha World-Herald",
-     "date": "Wed, 09 Dec 2026 13:02:14 GMT"
-    },
-    {
-     "title": "Nebraska’s $98.7M Senate race was the most expensive election in state history - Kearney Hub",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVG9qMl9YRldmRFEyd2pYQkFnQ3NsT1JUcnU4N3hsM0pVTWhyd2lJVGtqbF9CNTJIdWp6enBFMS11RzNKSjh6MWFvNmRldUFxRjFBZTVCVkI5Q0lrOXEteWRHY0s2WjY4aU1hM0pBX1M0eVcyQzIwbDI5ZWwwU3NhVW9kZXVKaU44Vm9XZTlQTHowT2txb25Ud2ZfZ1RNOVVlTjdiSndNYTVjeHdMTGZvbkJn?oc=5",
-     "source": "Kearney Hub",
+     "title": "Nebraska’s $98.7M Senate race was the most expensive election in state history - The Grand Island Independent",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQkNZSV9CWExQeW5TZm1kR3hGMkp2dzIwWUxxQTNoSmtXM0tZVUpEWHoyNGNMOUpoOVhqNkV6M0JDendDTXNqMHlLeWU2amVCRURSak5HeWFVa3kzNFhnUU9pemZyME02cERJYW1FQ2V5bmZndjBkMnhlWUZOQVRzWnZNb0k1TFcxN1RmeUt2d1ZocEZDSHU4eUR5dzZ4Qm9GbDZXeUNDS2YxdlprTDFDQnNNcG9Damc?oc=5",
+     "source": "The Grand Island Independent",
      "date": "Wed, 09 Dec 2026 17:55:00 GMT"
+    },
+    {
+     "title": "Nebraska Elections: Who Led In Prediction Markets - Forbes",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSzFKSVdHR0VwdEdXbjVyY05kU3Q3MWxzd3RLd2dJUDJJZm9SU3dYSDhYVDV5alhLX2YzTVNUUDFraWdUclpEbFZtczIxLVNUY1JVVVk0ZWRtR2NIN3pLUDNSb2xONkkwLWRVZWRwTF80NGdRSThXcTlSSC1wYTBCUU9EQmFQU0JhWjFOVVM2UQ?oc=5",
+     "source": "Forbes",
+     "date": "Fri, 11 Dec 2026 13:00:00 GMT"
     }
    ],
    "money": [],
@@ -5457,7 +5464,7 @@
      "population": "lv",
      "margin": -6.0,
      "adjusted": -4.2,
-     "weight": 0.018,
+     "weight": 0.017,
      "tier": "Sin calificación",
      "partisan": "REP",
      "url": "",
@@ -5486,7 +5493,7 @@
      "population": "lv",
      "margin": -4.0,
      "adjusted": -2.2,
-     "weight": 0.018,
+     "weight": 0.017,
      "tier": "Sin calificación",
      "partisan": "REP",
      "url": "",
@@ -5515,7 +5522,7 @@
      "population": "lv",
      "margin": 0.0,
      "adjusted": 0.4,
-     "weight": 0.119,
+     "weight": 0.113,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -5602,7 +5609,7 @@
      "population": "lv",
      "margin": -6.0,
      "adjusted": -6.0,
-     "weight": 0.113,
+     "weight": 0.108,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -5631,7 +5638,7 @@
      "population": "lv",
      "margin": -1.0,
      "adjusted": -1.2,
-     "weight": 0.059,
+     "weight": 0.056,
      "tier": "538 2.7/3",
      "partisan": null,
      "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
@@ -5667,7 +5674,7 @@
      "population": "lv",
      "margin": 1.0,
      "adjusted": 0.7,
-     "weight": 0.023,
+     "weight": 0.022,
      "tier": "538 1.2/3",
      "partisan": "DEM",
      "url": "",
@@ -5696,7 +5703,7 @@
      "population": "lv",
      "margin": -2.0,
      "adjusted": -2.0,
-     "weight": 0.02,
+     "weight": 0.019,
      "tier": "538 1.5/3",
      "partisan": "DEM",
      "url": "",
@@ -5725,7 +5732,7 @@
      "population": "lv",
      "margin": -3.0,
      "adjusted": -1.8,
-     "weight": 0.015,
+     "weight": 0.014,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "https://backend.natpublicaffairs.com/media/NE_Tracker_R2_Trend_Memo_102226.7.pdf",
@@ -5810,7 +5817,7 @@
      "population": "lv",
      "margin": 1.0,
      "adjusted": 1.4,
-     "weight": 0.031,
+     "weight": 0.03,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -5839,7 +5846,7 @@
      "population": "lv",
      "margin": -5.0,
      "adjusted": -1.8,
-     "weight": 0.009,
+     "weight": 0.008,
      "tier": "538 1.1/3",
      "partisan": "REP",
      "url": "",
@@ -5893,7 +5900,7 @@
    ],
    "n_polls": 15,
    "wikipedia": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Nebraska",
-   "p_sim": 0.0834,
+   "p_sim": 0.0799,
    "rating": "Probable R"
   },
   {
@@ -5920,20 +5927,14 @@
     "race_sd": 3.15,
     "nat_sd": 2.0,
     "total_sd": 3.73,
-    "p_model": 0.9338
+    "p_model": 0.9339
    },
    "markets": {},
    "market_urls": {},
    "p_market": null,
-   "p_final": 0.9338,
+   "p_final": 0.9339,
    "sentiment": null,
    "headlines": [
-    {
-     "title": "Watch live: El-Sayed, Rogers to square off in Nexstar’s Michigan Senate debate - The Hill",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNV9RMng5NWdwdjZydHZYdkZQeElmT1RYV29pV2lzQ3N4UHRySzlIbm1DREM3bVhxaGZaUHhMU1hWczNSLVFWNFpVTFdvaG1kN0kxWWU2dTd3T0xpdnJCdVJtQjhhWVFwb09pU3NwRlBSYU1aQWI1dVdOMEt3UWhSaUxJMDVBcUR3OTBwU0pDakM4WEc0dVVVaFVUUk5OTXlUYUJ4bjBSN1ZZbUFfcUFjOUtiaEpheHJlODBnZtIBwgFBVV95cUxPSXp4bFFsZHBGWjNIWnhySFQ1MW1EdVFrOURYZFVZMVNiZjlXVnJERW5fMnR1dWFBZWpTWklaYkpLQ2VTTGxyd3ptSWtHSnlaengtOU1ocG4takZaSWR0eEFXNy1MNU10X19STGtaM2ZIeGdNQThwQmdzOVl6Y0RvRkhEZWVKblRwYlZvMy1HdTNqZGtvUlRSQUJGaDkxVHJrN3RFS2NTSTZFZ2g2SzhrMWV0SGN6TGs4UWJXVmxWUTYwdw?oc=5",
-     "source": "The Hill",
-     "date": "Wed, 09 Dec 2026 16:24:00 GMT"
-    },
     {
      "title": "Senator-elect Abdul El-Sayed to take oath on Michigan's oldest known Quran - Michigan Public",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSWVENlRaZFNWTGFzTktGLUFmV2g2Y1cweGdYN1pVdUZvMmRIVjV2N2RqdktfMXBDQW8yenJBSHNIVlRUR3pRdUZ4V2x0MklYdFdkNlFucFVHbWUzM3ZXeFpObWp3T0ZuTHlyOXBHV1ExWGVPa0lOdnJfX3ZiWTdkbE9sVk9sRF9Bem9NLVY4VVlUZ1Vna2NVRFNxOVQyNFpubEZVMmIzUWVkZjBJUm9hMldNVFRhTVQyS0tfVUFuMUhYUGlhcUxNSUt6UGl4QQ?oc=5",
@@ -5947,16 +5948,22 @@
      "date": "Sun, 06 Dec 2026 23:47:08 GMT"
     },
     {
-     "title": "Michigan U.S. Senate Election 2026: Latest Polls - The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZXg4R2RiNm5LQjloa25FZEFhY2tCX2k3U0ExVEJnNzVWeW1Ba21fbkRxYlFFX3M2TDdLeGlQUnViWGNfbFZWdlBiVHhNNUFqZE5ISjhsdlB5dGRPZ3ZaRVlpd24ybWMyX0dXUFFIWUFhbnM0c05DX1JLVmVYT0NFT1pFcHBGYU9hLXAyOXRR?oc=5",
-     "source": "The New York Times",
-     "date": "Tue, 08 Dec 2026 21:18:41 GMT"
+     "title": "US Senate race was Michigan’s most expensive ever. It wasn’t even close - The Morning Sun",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPal96ejlKTnMtLXFqcVBRVHR2d2hDX3hZOFlBc09lRXV6OWFVTkpEck9tMFkzRFlGMHBIVGduNWFmSWRMNTB0YjcydDJXcWN2SVVtU3I2QWdMRnhZZlVPUjBhWU14WlJrSEYwVjcwLTZTVVp4U1ZIYXN5b3pybkJuRnpFdlZDSm5WWm5mM0tmRUNBMjNOTkN1RUhVcU9JWWZNVVpBQWJpY2MxT1VBem84?oc=5",
+     "source": "The Morning Sun",
+     "date": "Thu, 10 Dec 2026 10:54:10 GMT"
     },
     {
-     "title": "US Senate race was Michigan’s most expensive ever. It wasn’t even close - The Oakland Press",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMG5YN2lUZHd6Nlo0UnR3dE1ucDlMN0hoaEVSd2NNYU1DX3htQWl0OURubVMyRk1qSFJDTHlRRWdMNEw5S2JrZjhDMW4xUmo4WlRZT012Q3Z1TFl2NDRwdEN2ZXRiWkpOQnBtREFHN1F6ZWRSSFp1dVlZaHRRS3luVkx3ZlprUFd2UEdJeGJSZ1JJWUJFTmpJSDkwU0g1MXBXemlpYUZ2ZFZpMDdlQzV3SHFB?oc=5",
-     "source": "The Oakland Press",
-     "date": "Thu, 10 Dec 2026 10:55:30 GMT"
+     "title": "Haley Stevens takes aim at El-Sayed over book deal - The National News Desk",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSFZSalRyckxYWHJ0OU9pVzBsT0FSRTVqUHlGZ1l5OUtrQUNqdU5faVVOWlcxdEJkSGI3RnZISkdaQTlEdEpIWDlTRm9XbmFPdFNqN0VRd0dCaWJ5TWdNRjljVVp3dkZwd3Bta0xoTXpBeGhGYVV6c3JMZVFLTF9rcVlvUDJoalg5cVJFODl4VGRyU1hWWlBwS2Nyb0JCTElnWFJneFplM1FCcnlEYXZuVnlpOEd2bFZzdThOUy1MVFZ3SlBTMDdRQTlpR0EyUWh2MGlFc3IwWlc0cHFuX2lKTUR4dkcxZ3hNZGc?oc=5",
+     "source": "The National News Desk",
+     "date": "Fri, 11 Dec 2026 21:00:35 GMT"
+    },
+    {
+     "title": "El-Sayed shuts down 2028 White House chatter: ‘I don’t want that’ - The Hill",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU1BuaVNEUDdmb0FMQ3FfOE1NYjhTX0VhNGc2dG51bUgwcGYwUzlYMzJuc3ViZDVQSGUtS1hUQ1hFMzFaYUdic1owaHNfRHlNZG9BZ3hZWGprdW5mNEtBUUlpZHZzbFFwTVJTUm5oODJLc0psMDB0MFBobVQ0dVRZb3Y4c1VJTWhkSHc4UFdjaGUxYmt6RmR4TUcxbUlyb0RGY1FfRTIxM3lIN05H0gGyAUFVX3lxTFBzQlVVam9RWk1FY050dkhIdGRYbTJfQmVtelA0Y2Vvb2w0bmI5eDkwci1fVkk1RkF5MEpTVFh5d3NOOWxPenNReU5VRVNoVTgzdWo3eDhaQ2p1VjNQUV9HNHNpVWI3em9fWlp0ZE1yd1RHbklSZmFPOXBxWGt6LU1JNFVGU24xaXlpQnpCYk1aNjItVDU4T3M4U3REblowc2xTdWQ2azhuUWgtVTJxdnowY0E?oc=5",
+     "source": "The Hill",
+     "date": "Wed, 09 Dec 2026 00:05:00 GMT"
     }
    ],
    "money": [],
@@ -6081,7 +6088,7 @@
      "population": "lv",
      "margin": 2.0,
      "adjusted": 2.7,
-     "weight": 0.108,
+     "weight": 0.103,
      "tier": "538 1.8/3",
      "partisan": null,
      "url": "",
@@ -6110,7 +6117,7 @@
      "population": "lv",
      "margin": 11.0,
      "adjusted": 11.0,
-     "weight": 0.104,
+     "weight": 0.099,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "https://www.nytimes.com/interactive/2026/11/01/polls/times-siena-mi-poll-toplines.html",
@@ -6137,7 +6144,7 @@
      "population": "lv",
      "margin": 6.0,
      "adjusted": 7.4,
-     "weight": 0.071,
+     "weight": 0.068,
      "tier": "538 2.9/3",
      "partisan": null,
      "url": "",
@@ -6166,7 +6173,7 @@
      "population": "lv",
      "margin": 1.0,
      "adjusted": 3.5,
-     "weight": 0.026,
+     "weight": 0.024,
      "tier": "538 0.7/3",
      "partisan": "REP",
      "url": "",
@@ -6195,7 +6202,7 @@
      "population": "lv",
      "margin": 10.0,
      "adjusted": 4.4,
-     "weight": 0.029,
+     "weight": 0.028,
      "tier": "538 1.1/3",
      "partisan": "DEM",
      "url": "",
@@ -6224,7 +6231,7 @@
      "population": "lv",
      "margin": 3.0,
      "adjusted": 4.0,
-     "weight": 0.085,
+     "weight": 0.081,
      "tier": "Manual B",
      "partisan": null,
      "url": "",
@@ -6253,7 +6260,7 @@
      "population": "lv",
      "margin": 2.0,
      "adjusted": 2.5,
-     "weight": 0.075,
+     "weight": 0.071,
      "tier": "538 2.1/3",
      "partisan": null,
      "url": "",
@@ -6282,7 +6289,7 @@
      "population": "lv",
      "margin": 8.0,
      "adjusted": 6.6,
-     "weight": 0.157,
+     "weight": 0.149,
      "tier": "538 2.7/3",
      "partisan": null,
      "url": "",
@@ -6311,7 +6318,7 @@
      "population": "lv",
      "margin": 11.0,
      "adjusted": 11.0,
-     "weight": 0.104,
+     "weight": 0.099,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -6340,7 +6347,7 @@
      "population": "lv",
      "margin": 4.0,
      "adjusted": 4.4,
-     "weight": 0.136,
+     "weight": 0.129,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/ttw_mi_20261026_lv.pdf",
@@ -6368,7 +6375,7 @@
      "population": "lv",
      "margin": 5.0,
      "adjusted": 6.8,
-     "weight": 0.027,
+     "weight": 0.026,
      "tier": "Manual B",
      "partisan": "REP",
      "url": "",
@@ -6397,7 +6404,7 @@
      "population": "lv",
      "margin": 5.0,
      "adjusted": 5.1,
-     "weight": 0.022,
+     "weight": 0.021,
      "tier": "Sin calificación",
      "partisan": "DEM",
      "url": "https://x.com/joshorton/status/2115883461076545615?a=RFp0CZRkuV44JoFJOZQ&s=20",
@@ -6425,7 +6432,7 @@
      "population": "lv",
      "margin": 7.0,
      "adjusted": 6.8,
-     "weight": 0.062,
+     "weight": 0.059,
      "tier": "538 2.4/3",
      "partisan": null,
      "url": "https://www.cbsnews.com/detroit/news/el-sayed-widens-lead-rogers-michigan-senate-poll/",
@@ -6469,7 +6476,7 @@
      "population": "lv",
      "margin": 7.0,
      "adjusted": 6.8,
-     "weight": 0.096,
+     "weight": 0.091,
      "tier": "538 2.8/3",
      "partisan": null,
      "url": "https://www.cnn.com/2026/10/29/politics/cnn-polls-michigan-maine-texas-kansas-senate-races-midterms-vis",
@@ -6496,7 +6503,7 @@
      "population": "lv",
      "margin": 7.0,
      "adjusted": 6.8,
-     "weight": 0.087,
+     "weight": 0.083,
      "tier": "538 2.4/3",
      "partisan": null,
      "url": "",
@@ -6525,7 +6532,7 @@
      "population": "lv",
      "margin": 4.0,
      "adjusted": 4.1,
-     "weight": 0.035,
+     "weight": 0.034,
      "tier": "538 2.6/3",
      "partisan": "DEM",
      "url": "",
@@ -6554,7 +6561,7 @@
      "population": "lv",
      "margin": 7.4,
      "adjusted": 7.0,
-     "weight": 0.116,
+     "weight": 0.111,
      "tier": "Manual A",
      "partisan": null,
      "url": "https://polisci.msu.edu/news-events/news/smidt-poll102926.html",
@@ -6582,7 +6589,7 @@
      "population": "lv",
      "margin": 5.0,
      "adjusted": 5.9,
-     "weight": 0.037,
+     "weight": 0.035,
      "tier": "Sin calificación",
      "partisan": "DEM",
      "url": "",
@@ -6611,7 +6618,7 @@
      "population": "lv",
      "margin": 6.0,
      "adjusted": 6.2,
-     "weight": 0.074,
+     "weight": 0.07,
      "tier": "Manual A",
      "partisan": null,
      "url": "",
@@ -6640,7 +6647,7 @@
      "population": "lv",
      "margin": 1.0,
      "adjusted": 3.5,
-     "weight": 0.047,
+     "weight": 0.044,
      "tier": "538 2.0/3",
      "partisan": null,
      "url": "https://insideradvantage.com/insideradvantage-senate-surveys-mi-el-sayed-47-rogers-46-ia-hinson-47-turek-45-oh-brown-47-husted-44/",
@@ -6664,7 +6671,7 @@
    ],
    "n_polls": 49,
    "wikipedia": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Michigan",
-   "p_sim": 0.9427,
+   "p_sim": 0.9428,
    "rating": "Probable D"
   },
   {
@@ -6686,31 +6693,19 @@
     "structural": -5.69,
     "expert": -8.25,
     "poll_avg": -4.99,
-    "poll_weight": 0.53,
-    "mean": -5.93,
+    "poll_weight": 0.51,
+    "mean": -5.96,
     "race_sd": 3.43,
     "nat_sd": 2.0,
     "total_sd": 3.97,
-    "p_model": 0.0677
+    "p_model": 0.0669
    },
    "markets": {},
    "market_urls": {},
    "p_market": null,
-   "p_final": 0.0677,
+   "p_final": 0.0669,
    "sentiment": null,
    "headlines": [
-    {
-     "title": "Florida U.S. Senate Election 2026: Latest Polls - The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORGtrZEJCdkhXejNsdlFyVUJxcTRjcTQtQWlMUGQxQVc5UnhFWEpYR19GN0VyaE5YNEtzQzd5Tmh4V1RhUjlXVmw2dk9pTG5FQ3JLWk15VFVteGYxNkFQUnpaWWN4RVlILTNna1BDLXhpYzNQSVktbUZpeUNPb0Q3MXI0RGxad3ZMTUtVYw?oc=5",
-     "source": "The New York Times",
-     "date": "Tue, 08 Dec 2026 21:19:33 GMT"
-    },
-    {
-     "title": "2026 Florida Midterm Election Results - AP News",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VNEhSb2JEUkpoOFdOVlNlNEJhcE5wS2drSmZvYzhhMXBwSEFGWTN0bDF2d2NKLUhKUjA2OXJaN3NsNkJReTdaU2V6cVczeTVjSkg3cnAtNklka1A1X09oV2dwdFhjN1RoTWxZ?oc=5",
-     "source": "AP News",
-     "date": "Tue, 08 Dec 2026 08:00:00 GMT"
-    },
     {
      "title": "Democrats Underfunded Black Candidates. Now They Must Pay Up - The Black Wall Street Times",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWlhlY3BBWEZjSHVCWDF3WjBGdUxzMHdTWVQzWjRBMXFGd2VGeTBTS195QW0xeGxpZG1TQ2Zhcm9KR29oRG1qeWZHWTlyYnZkRjVCcTI2S1ZfaFR2M19idHRyeDlGZnNLOHRVaFRDczR4b0swY2RvUFVNR0MxelQ5T1NZLURhdm9qelpjbTAxSXNPQ1Z1cUVNbUx0dVA1T2FKV0hEVXR3?oc=5",
@@ -6718,16 +6713,28 @@
      "date": "Wed, 09 Dec 2026 15:07:37 GMT"
     },
     {
-     "title": "Primaries: Trump-endorsed Mills of Florida loses, as candidates vie for final 2 spots in Alaska Senate race - ABC News - Breaking News, Latest News and Videos",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbXh2Tkt2RGlzQTRQekdYVU1GMXd2MXotbTVraC1hNEVtX0huelhpRTRadHY4SDdhUlR5b19lVGsyZHZYdVRZUTZFcW1TZDU2czAyMDFjcW5tZ2ZDbGxFYk9IYWxTNmwta1ZGbGEyXzE4UGlEbmNSVjRCZDFMNkNndmxlX29PVm9LMlN2dHJIZ0VNYzlPNmlxS1JoallHSUXSAaQBQVVfeXFMT2pLdkhjMjI3UnZxZmNEU3hvTDdXLXRLUVZURF93QnRVYkpYMWp1SXV2eElDcXhHZFBEVko4NzluSWYwbThTWktILTl4U2g0Mmo0QUpneW91Tm9MT2NUWkNJMDNXa2k5QkNfUGlWbkFTRzNBTndhSDJRYnJLTTRadjlPUFZFSnA5bmIwSndhMlZsU3pHcTJrZ0tTdVZhTWVmVTFzYng?oc=5",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "date": "Thu, 10 Dec 2026 11:42:45 GMT"
-    },
-    {
      "title": "Tax Revolt in the Sunshine State - Liberal Currents",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QUUltd3JxcE8xcmZKNTh2SUttdzdoaXZpYzMyYzNaNURuUTIwVUdHbnJjVVJYM2RUX2xxbDBfU08xMHl1TE9RT0JXTWtaREh4WGZOQi1LcXdxQ3FWaXA2dzlNeW8zbVprcE9LVE9odUNnYzg?oc=5",
      "source": "Liberal Currents",
      "date": "Thu, 10 Dec 2026 07:03:01 GMT"
+    },
+    {
+     "title": "OP-ED: The Florida Disappointment - BlackPressUSA",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ENTNzRE81QjhobExOR3FKUHVlRDBiUzlUbUdrVUswek5lcVQxem5rVnhGSWF6cDFtUVp1US1JQmI1ZF90RWRFY05fQzFjaGJkcllCX1VkYWhQSy1ONEZGcDRpd0dkWGlBZk1j?oc=5",
+     "source": "BlackPressUSA",
+     "date": "Thu, 10 Dec 2026 05:10:36 GMT"
+    },
+    {
+     "title": "The outline of Florida’s next special elections - Politico",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWEthbGZWUFRrcjJyVW5NN0ZJM0NkTmJUV1JyM2pLYVpaUi01dExlZWJvenB0eHRaTlZLb3hONl9uRTZjc0ExWGozZHk2SEFrZjN3V3lqTFV2WWFPaERlMmt3cVlCQzhLVFBtS2Z5alc2SS1aZjVGN0dtVzlXbXJSZHltMTdSMy1lb2RSVDB1MGg1Yl83YWdHRGFVWk8yaTNxR0ZZc3I0MHhEWmlTY0JaTHN2SnY4bzZ5NlVadQ?oc=5",
+     "source": "Politico",
+     "date": "Tue, 08 Dec 2026 12:00:00 GMT"
+    },
+    {
+     "title": "'If You Gon' be Big and Bad': Black Florida Lawmaker Dares Racist Who Sent Her Hate Mail to Reveal Their Identity - Atlanta Black Star",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVVY0bzhnYTRCc2lBbG5Wdnc1LWJTaElnbDZxSnVOSnYwaGM2QW1oMGZTa0QzSGZOVV9xeTg4bHNqUHAyX3pXYU94TnlJT1hEQkFXUnpHa3k0Tkd5VHBOZmF0cVl5bFJhM1Q3TmQtb1dRS3hjX0RDTFNNem5yV0tpZW5SVHVtbXgta0tlSi1Yelc?oc=5",
+     "source": "Atlanta Black Star",
+     "date": "Fri, 11 Dec 2026 22:17:17 GMT"
     }
    ],
    "money": [],
@@ -6814,7 +6821,7 @@
      "population": "lv",
      "margin": -2.0,
      "adjusted": -1.1,
-     "weight": 0.056,
+     "weight": 0.054,
      "tier": "Sin calificación",
      "partisan": "DEM",
      "url": "https://afightworthhaving.com/polling/2026/florida",
@@ -6845,7 +6852,7 @@
      "population": "lv",
      "margin": -6.0,
      "adjusted": -5.3,
-     "weight": 0.034,
+     "weight": 0.033,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "https://www.activote.net/polls/2026/fl-u-s-senate/",
@@ -6872,7 +6879,7 @@
      "population": "lv",
      "margin": -8.0,
      "adjusted": -8.2,
-     "weight": 0.06,
+     "weight": 0.057,
      "tier": "538 2.7/3",
      "partisan": null,
      "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
@@ -6903,7 +6910,7 @@
      "population": "lv",
      "margin": -8.0,
      "adjusted": -4.8,
-     "weight": 0.023,
+     "weight": 0.022,
      "tier": "538 1.1/3",
      "partisan": "REP",
      "url": "https://battlegrounds.coefficient.org/fl/",
@@ -6934,7 +6941,7 @@
      "population": "lv",
      "margin": -4.0,
      "adjusted": -4.2,
-     "weight": 0.087,
+     "weight": 0.083,
      "tier": "Manual A",
      "partisan": null,
      "url": "https://static1.squarespace.com/static/6994d571bce3436c60d86870/t/6ad8a5ec13c20404a1f8052b/1792583148294/UNF+PORL+FALL+Statewide+2026+FLLV+-+Press+Release+1021+EMBARGO.pdf",
@@ -6961,7 +6968,7 @@
      "population": "lv",
      "margin": -6.0,
      "adjusted": -5.8,
-     "weight": 0.021,
+     "weight": 0.02,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "https://www.mdwcomm.com/media/florida-statewide-poll-october-2026.html",
@@ -6988,7 +6995,7 @@
      "population": "lv",
      "margin": -2.0,
      "adjusted": -3.3,
-     "weight": 0.023,
+     "weight": 0.022,
      "tier": "538 2.4/3",
      "partisan": null,
      "url": "https://floridapolitics.com/archives/823921-new-st-pete-polls-survey-has-ashley-moody-at-47-angie-nixon-at-45-and-the-senate-race-still-inside-the-margin-of-error/",
@@ -7015,7 +7022,7 @@
      "population": "lv",
      "margin": -10.0,
      "adjusted": -8.2,
-     "weight": 0.017,
+     "weight": 0.016,
      "tier": "538 1.8/3",
      "partisan": null,
      "url": "https://jmipoll.com",
@@ -7042,7 +7049,7 @@
      "population": "rv",
      "margin": -12.0,
      "adjusted": -10.2,
-     "weight": 0.018,
+     "weight": 0.017,
      "tier": "538 1.8/3",
      "partisan": null,
      "url": "https://jmipoll.com/",
@@ -7069,7 +7076,7 @@
      "population": "lv",
      "margin": -1.0,
      "adjusted": -1.4,
-     "weight": 0.018,
+     "weight": 0.017,
      "tier": "538 1.4/3",
      "partisan": null,
      "url": "https://changeresearch.com/research/2026/2026-09-28-florida-aapor-methodology-statement",
@@ -7154,7 +7161,7 @@
      "population": "lv",
      "margin": -0.4,
      "adjusted": -1.7,
-     "weight": 0.009,
+     "weight": 0.008,
      "tier": "538 2.4/3",
      "partisan": null,
      "url": "https://floridapolitics.com/archives/820638-poll-byron-donalds-44-david-jolly-43-in-dead-heat-race-for-florida-governor/",
@@ -7177,7 +7184,7 @@
    ],
    "n_polls": 13,
    "wikipedia": "https://en.wikipedia.org/wiki/2026_United_States_Senate_special_election_in_Florida",
-   "p_sim": 0.0631,
+   "p_sim": 0.0625,
    "rating": "Probable R"
   },
   {
@@ -7199,31 +7206,19 @@
     "structural": 13.61,
     "expert": 6.0,
     "poll_avg": 5.17,
-    "poll_weight": 0.71,
-    "mean": 6.52,
+    "poll_weight": 0.7,
+    "mean": 6.56,
     "race_sd": 3.42,
     "nat_sd": 2.0,
     "total_sd": 3.96,
-    "p_model": 0.95
+    "p_model": 0.9512
    },
    "markets": {},
    "market_urls": {},
    "p_market": null,
-   "p_final": 0.95,
+   "p_final": 0.9512,
    "sentiment": null,
    "headlines": [
-    {
-     "title": "Minnesota U.S. Senate Election 2026: Latest Polls - The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ29VOTM1R0Q5V2RtWENRRDFjMDhfcF9pNlJmRHpuNmYxemdnVkUyelRjQ2xWR1ZScVF5M19zdkFYRlRUUEJfcFVYT1ctVS1jMkV4ZkdQdTE1bWdNbGd4bnN0bTE0Rk15VzU0d1QtRlhsdU1NREd4N1o2Q3BPVWRfVTFONktxNmNDbWNQS2ZYbw?oc=5",
-     "source": "The New York Times",
-     "date": "Tue, 08 Dec 2026 21:19:53 GMT"
-    },
-    {
-     "title": "Minnesota U.S. Senate Election Live Results 2026 - AP News",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtVlB1RE53YVlWOWc1emd2bm9senc1NFQ1cE1MVkxwMDFmR1lVcktCLTNCelVla043S3Q5ZEpETmx0S29ZZHlGOVA3SDQ4clV0MGtCVlBTLVhnVW5zZzZvV0pVbTJEdS13SS1hRl9KeUZRc0o0bFN6Zy1SWQ?oc=5",
-     "source": "AP News",
-     "date": "Wed, 09 Dec 2026 08:00:00 GMT"
-    },
     {
      "title": "Michele Tafoya wins Minnesota primary for U.S. Senate, advances to general election - Sports Business Journal",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSzdJcFBNM3o2eFFLYWM2dTZja1QxUEdVbGUycTZIYndYZ2w5cXJZYlhVaXBtZ0oyTUJRTFdCNGV3NTd6ZTBydDdoMk5abV9PcEw2TDBSQmJCM2RpZGpmNmZYeEVDTVNhYWVFZ0lSZDFQdzVJQkRyUWl0RzZqaFlfbXdZMnpReWFZS2U0VnB6UVpGZkhmc29fOTBpME8xNE1qWE1kWW9nVUs2YWtKOE15Vk1UejM0RTNuSVo2QVhQTndHa3Q5VG5zQ1paX2YzZE5qamdFNmh3?oc=5",
@@ -7234,13 +7229,25 @@
      "title": "Minnesota Elections: Who Led In Prediction Markets - Forbes",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM1pWSlVJX3dZbUM2UDB1aXlMbXhQajBNWEpIYmYwYWt2ZXBvLWlQRjNCVzZtWkdoOWNqNWd4dVVNUnlZc1Joa0oxX292M0xSNDI2NE14UlJPck9aYUNqOW1BRlhOdjB1aEVIbHhJd3pLczhCRmVJZVJqY1U3cV9FX2IyTnJLZHJUY0FhdHZEaTk?oc=5",
      "source": "Forbes",
-     "date": "Thu, 10 Dec 2026 12:54:00 GMT"
+     "date": "Fri, 11 Dec 2026 13:00:00 GMT"
     },
     {
      "title": "Tina Smith says goodbye to the Senate: \"a love letter to Minnesota\" - Audacy",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QSnBvU2tfNDd3dVZnUHZaSEY5RktSYjZuRFFQT1JmMkNQUk11bEF4SF94UEFKbmYtcjVLV0RZdU82RmJaY2MzeEk0LXB5YzhoLVRkQk1NSEt2blo4cjRJeDJCSnRjc1k2MG41N0JFV042UGh0MUEwM2sydWhIWGc?oc=5",
      "source": "Audacy",
      "date": "Thu, 10 Dec 2026 18:55:00 GMT"
+    },
+    {
+     "title": "Which sports figures won or lost in the midterm elections? Tracking 7 big names - The Athletic - The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZl9UekNJNnVHYzY4cVFMWHNYZDk5ajFYdC0yQWNPcXo0V0dzVWMzbmpaNlliQmdqRmlYcGQzMTdnZFNnaFdwcUxDa2JHYnNJaFdWTGxLODBsR3lkcElUZHNSVENHMFoyQ0dFb2JfMDg2XzF2cFBZRkc3VHRqaXJlLVc0WENRNkFYa00tR2d0YTVLSjBmSmJfZEpBZ2diYm1vZ2hZZTJVaGw1QQ?oc=5",
+     "source": "The New York Times",
+     "date": "Wed, 09 Dec 2026 08:00:00 GMT"
+    },
+    {
+     "title": "Taylor Swift Steps Out in Black Shoestring Tank Dress After Chiefs Game - Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbWxtWl9rM1hMVWxFbDJ4N18yTzI5ZFJMb1NaRVFMc3Z6MTUxMVRqTDhxWE1BUGdPYkhteUE1dFA3THVueGZhSGJCVndjNl9FazBNM09sNzRZazZPeFNvb3pFaXVtVHhVQ04xRzNKYWdCY0h5aF9zd1NUb3lNVFdWNHJVNV9KSXY4dzlIbkdyRVk0SHpnRjRqV3NoeXhoZldpQlliWmRnNkxfOEU5al9KWlJYZw?oc=5",
+     "source": "Yahoo",
+     "date": "Wed, 09 Dec 2026 08:05:03 GMT"
     }
    ],
    "money": [],
@@ -7353,7 +7360,7 @@
      "population": "lv",
      "margin": 2.0,
      "adjusted": 0.6,
-     "weight": 0.222,
+     "weight": 0.211,
      "tier": "538 2.7/3",
      "partisan": null,
      "url": "https://pollstergraph.com/poll/exclusive-atlas-us-mn-20261101-senate",
@@ -7381,7 +7388,7 @@
      "population": "lv",
      "margin": 5.0,
      "adjusted": 5.5,
-     "weight": 0.075,
+     "weight": 0.071,
      "tier": "538 2.1/3",
      "partisan": null,
      "url": "",
@@ -7410,7 +7417,7 @@
      "population": "lv",
      "margin": 9.0,
      "adjusted": 8.5,
-     "weight": 0.081,
+     "weight": 0.077,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "",
@@ -7439,7 +7446,7 @@
      "population": "lv",
      "margin": 3.0,
      "adjusted": 5.5,
-     "weight": 0.085,
+     "weight": 0.081,
      "tier": "538 2.0/3",
      "partisan": null,
      "url": "https://insideradvantage.com/insideradvantage-final-minnesota-senate-survey-flanagan-49-tafoya-46/",
@@ -7475,7 +7482,7 @@
      "population": "lv",
      "margin": 7.0,
      "adjusted": 7.8,
-     "weight": 0.053,
+     "weight": 0.051,
      "tier": "538 2.8/3",
      "partisan": null,
      "url": "",
@@ -7504,7 +7511,7 @@
      "population": "lv",
      "margin": 14.0,
      "adjusted": 14.0,
-     "weight": 0.094,
+     "weight": 0.089,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -7533,7 +7540,7 @@
      "population": "lv",
      "margin": 4.0,
      "adjusted": 4.2,
-     "weight": 0.029,
+     "weight": 0.028,
      "tier": "538 1.3/3",
      "partisan": "REP",
      "url": "",
@@ -7562,7 +7569,7 @@
      "population": "lv",
      "margin": 3.0,
      "adjusted": 4.8,
-     "weight": 0.023,
+     "weight": 0.022,
      "tier": "Manual B",
      "partisan": "REP",
      "url": "",
@@ -7591,7 +7598,7 @@
      "population": "lv",
      "margin": 3.0,
      "adjusted": 5.5,
-     "weight": 0.016,
+     "weight": 0.015,
      "tier": "538 0.7/3",
      "partisan": "REP",
      "url": "",
@@ -7620,7 +7627,7 @@
      "population": "lv",
      "margin": 3.0,
      "adjusted": 3.0,
-     "weight": 0.03,
+     "weight": 0.028,
      "tier": "538 2.8/3",
      "partisan": null,
      "url": "https://kstp.com/kstp-news/top-news/kstp-surveyusa-poll-swing-in-senate-and-ag-races-klobuchar-up-slightly-on-demuth/",
@@ -7655,7 +7662,7 @@
      "population": "lv",
      "margin": 3.0,
      "adjusted": 3.8,
-     "weight": 0.024,
+     "weight": 0.023,
      "tier": "538 2.8/3",
      "partisan": null,
      "url": "",
@@ -7684,7 +7691,7 @@
      "population": "lv",
      "margin": 4.0,
      "adjusted": 4.2,
-     "weight": 0.033,
+     "weight": 0.031,
      "tier": "538 2.6/3",
      "partisan": null,
      "url": "",
@@ -7713,7 +7720,7 @@
      "population": "lv",
      "margin": 3.0,
      "adjusted": 4.8,
-     "weight": 0.01,
+     "weight": 0.009,
      "tier": "Manual B",
      "partisan": "REP",
      "url": "",
@@ -7742,7 +7749,7 @@
      "population": "rv",
      "margin": 4.0,
      "adjusted": 4.2,
-     "weight": 0.028,
+     "weight": 0.026,
      "tier": "538 1.9/3",
      "partisan": null,
      "url": "",
@@ -7807,7 +7814,7 @@
      "population": "lv",
      "margin": 2.0,
      "adjusted": 2.3,
-     "weight": 0.015,
+     "weight": 0.014,
      "tier": "538 1.1/3",
      "partisan": null,
      "url": "https://www.bigdatapoll.com/blog/lone-star-state-poll-peggy-flanagan-holds-slight-lead-over-michele-tafoya-for-us-senate-in-minnesota/",
@@ -7868,7 +7875,7 @@
      "population": "lv",
      "margin": 1.0,
      "adjusted": 4.2,
-     "weight": 0.004,
+     "weight": 0.003,
      "tier": "538 1.1/3",
      "partisan": "REP",
      "url": "",
@@ -7932,7 +7939,7 @@
      "population": "lv",
      "margin": 0.0,
      "adjusted": 0.8,
-     "weight": 0.006,
+     "weight": 0.005,
      "tier": "538 2.8/3",
      "partisan": null,
      "url": "",
@@ -7957,7 +7964,7 @@
    ],
    "n_polls": 20,
    "wikipedia": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota",
-   "p_sim": 0.9571,
+   "p_sim": 0.9579,
    "rating": "Probable D"
   },
   {
@@ -7979,12 +7986,12 @@
     "structural": 12.21,
     "expert": 6.73,
     "poll_avg": 8.41,
-    "poll_weight": 0.66,
-    "mean": 8.77,
+    "poll_weight": 0.65,
+    "mean": 8.78,
     "race_sd": 3.45,
     "nat_sd": 2.0,
     "total_sd": 3.99,
-    "p_model": 0.9861
+    "p_model": 0.9862
    },
    "markets": {
     "Kalshi": 0.8586
@@ -7993,7 +8000,7 @@
     "Kalshi": "https://kalshi.com/markets/senatenh"
    },
    "p_market": 0.8586,
-   "p_final": 0.9669,
+   "p_final": 0.967,
    "sentiment": null,
    "headlines": [],
    "money": [],
@@ -8112,7 +8119,7 @@
      "population": "lv",
      "margin": 8.0,
      "adjusted": 6.6,
-     "weight": 0.141,
+     "weight": 0.134,
      "tier": "538 2.7/3",
      "partisan": null,
      "url": "",
@@ -8141,7 +8148,7 @@
      "population": "lv",
      "margin": 12.0,
      "adjusted": 13.0,
-     "weight": 0.143,
+     "weight": 0.136,
      "tier": "538 2.6/3",
      "partisan": null,
      "url": "https://scholars.unh.edu/survey_center_polls/1011/",
@@ -8173,7 +8180,7 @@
      "population": "lv",
      "margin": 6.0,
      "adjusted": 7.2,
-     "weight": 0.017,
+     "weight": 0.016,
      "tier": "Sin calificación",
      "partisan": "REP",
      "url": "https://backend.natpublicaffairs.com/media/NH_General_Election_Memo_103126.2.pdf",
@@ -8205,7 +8212,7 @@
      "population": "lv",
      "margin": 6.0,
      "adjusted": 7.8,
-     "weight": 0.023,
+     "weight": 0.022,
      "tier": "Manual B",
      "partisan": "REP",
      "url": "",
@@ -8234,7 +8241,7 @@
      "population": "lv",
      "margin": 7.0,
      "adjusted": 7.3,
-     "weight": 0.096,
+     "weight": 0.091,
      "tier": "538 2.4/3",
      "partisan": null,
      "url": "https://www.anselm.edu/about/anselmian-hub/news/new-saint-anselm-college-poll-finds-democrats-leading-congressional-races-affordability-concerns-shape-election-landscape",
@@ -8262,7 +8269,7 @@
      "population": "lv",
      "margin": 7.0,
      "adjusted": 7.2,
-     "weight": 0.058,
+     "weight": 0.055,
      "tier": "538 2.9/3",
      "partisan": null,
      "url": "https://www.uml.edu/news/press-releases/2026/102826-new-england-polls.aspx",
@@ -8293,7 +8300,7 @@
      "population": "lv",
      "margin": 7.0,
      "adjusted": 7.4,
-     "weight": 0.057,
+     "weight": 0.054,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -8322,7 +8329,7 @@
      "population": "lv",
      "margin": 5.0,
      "adjusted": 6.2,
-     "weight": 0.006,
+     "weight": 0.005,
      "tier": "Sin calificación",
      "partisan": "REP",
      "url": "",
@@ -8351,7 +8358,7 @@
      "population": "lv",
      "margin": 7.0,
      "adjusted": 8.2,
-     "weight": 0.006,
+     "weight": 0.005,
      "tier": "Sin calificación",
      "partisan": "REP",
      "url": "",
@@ -8380,7 +8387,7 @@
      "population": "lv",
      "margin": 8.0,
      "adjusted": 8.4,
-     "weight": 0.045,
+     "weight": 0.043,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -8438,7 +8445,7 @@
      "population": "lv",
      "margin": 7.0,
      "adjusted": 7.3,
-     "weight": 0.024,
+     "weight": 0.023,
      "tier": "538 2.4/3",
      "partisan": null,
      "url": "",
@@ -8496,7 +8503,7 @@
      "population": "lv",
      "margin": 5.0,
      "adjusted": 5.0,
-     "weight": 0.016,
+     "weight": 0.015,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "https://www.nytimes.com/2026/09/24/us/politics/democrats-show-strength-in-michigan-senate-race-but-trail-in-maine-polls-find.html",
@@ -8523,7 +8530,7 @@
      "population": "lv",
      "margin": 5.0,
      "adjusted": 5.0,
-     "weight": 0.016,
+     "weight": 0.015,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -8629,9 +8636,9 @@
     "prior": 9.11,
     "structural": 9.21,
     "expert": 9.0,
-    "poll_avg": 10.45,
-    "poll_weight": 0.59,
-    "mean": 9.9,
+    "poll_avg": 10.46,
+    "poll_weight": 0.58,
+    "mean": 9.89,
     "race_sd": 3.51,
     "nat_sd": 2.0,
     "total_sd": 4.04,
@@ -8763,7 +8770,7 @@
      "population": "lv",
      "margin": 7.0,
      "adjusted": 9.5,
-     "weight": 0.142,
+     "weight": 0.135,
      "tier": "538 2.0/3",
      "partisan": null,
      "url": "https://jamesmagazinega.com/2026/11/02/48131/",
@@ -8791,7 +8798,7 @@
      "population": "lv",
      "margin": 10.0,
      "adjusted": 10.5,
-     "weight": 0.079,
+     "weight": 0.075,
      "tier": "538 2.1/3",
      "partisan": null,
      "url": "",
@@ -8820,7 +8827,7 @@
      "population": "lv",
      "margin": 15.0,
      "adjusted": 14.8,
-     "weight": 0.066,
+     "weight": 0.063,
      "tier": "538 2.7/3",
      "partisan": null,
      "url": "https://netchoice.org/netchoice-echelon-insights-poll-voters-rank-ai-regulation-far-behind-cost-of-living-want-one-national-ai-standard/",
@@ -8852,7 +8859,7 @@
      "population": "lv",
      "margin": 8.0,
      "adjusted": 8.7,
-     "weight": 0.027,
+     "weight": 0.026,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "https://www.activote.net/polls/2026/ga-u-s-senate/",
@@ -8880,7 +8887,7 @@
      "population": "lv",
      "margin": 6.9,
      "adjusted": 11.3,
-     "weight": 0.028,
+     "weight": 0.026,
      "tier": "Manual B",
      "partisan": null,
      "url": "https://quantusinsights.org/polling/f/georgia-two-weeks-out-ossoff-ahead-down-ballot-near-even",
@@ -8937,7 +8944,7 @@
      "population": "lv",
      "margin": 8.0,
      "adjusted": 8.5,
-     "weight": 0.055,
+     "weight": 0.052,
      "tier": "538 2.2/3",
      "partisan": null,
      "url": "https://www.ajc.com/politics/2026/10/ajc-poll-ossoff-leads-collins-in-georgias-us-senate-race/",
@@ -8965,7 +8972,7 @@
      "population": "lv",
      "margin": 8.0,
      "adjusted": 10.5,
-     "weight": 0.008,
+     "weight": 0.011,
      "tier": "538 0.7/3",
      "partisan": "REP",
      "url": "",
@@ -8994,7 +9001,7 @@
      "population": "lv",
      "margin": 10.0,
      "adjusted": 10.4,
-     "weight": 0.013,
+     "weight": 0.012,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "https://drive.google.com/file/d/1ztqd_FYClBh1OknXwKOqi6zJXxECcqDK/view?usp=sharing",
@@ -9021,7 +9028,7 @@
      "population": "lv",
      "margin": 10.8,
      "adjusted": 11.1,
-     "weight": 0.011,
+     "weight": 0.01,
      "tier": "538 1.1/3",
      "partisan": null,
      "url": "https://www.bigdatapoll.com/blog/peach-state-poll-jon-ossoff-opens-up-lead-over-mike-collins-in-georgia/",
@@ -9049,7 +9056,7 @@
      "population": "lv",
      "margin": 8.0,
      "adjusted": 10.5,
-     "weight": 0.014,
+     "weight": 0.013,
      "tier": "538 2.0/3",
      "partisan": null,
      "url": "https://insideradvantage.com/insideradvantage-georgia-survey-jackson-leads-by-two-in-race-for-governor-ossoff-leads-by-eight-in-senate-contest/",
@@ -9077,7 +9084,7 @@
      "population": "rv",
      "margin": 10.0,
      "adjusted": 10.4,
-     "weight": 0.017,
+     "weight": 0.016,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -9106,7 +9113,7 @@
      "population": "lv",
      "margin": 8.0,
      "adjusted": 8.4,
-     "weight": 0.019,
+     "weight": 0.018,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -9185,40 +9192,11 @@
      ],
      "verified": false,
      "side": "D"
-    },
-    {
-     "pollster": "Trafalgar Group",
-     "end_date": "2026-09-12",
-     "n": 1091,
-     "population": "lv",
-     "margin": 6.0,
-     "adjusted": 8.5,
-     "weight": 0.002,
-     "tier": "538 0.7/3",
-     "partisan": "REP",
-     "url": "",
-     "answers": [
-      {
-       "choice": "Jon Ossoff",
-       "pct": 49.0,
-       "party": "D"
-      },
-      {
-       "choice": "Mike Collins",
-       "pct": 43.0,
-       "party": "R"
-      }
-     ],
-     "sources": [
-      "wikipedia"
-     ],
-     "verified": false,
-     "side": "D"
     }
    ],
-   "n_polls": 16,
+   "n_polls": 15,
    "wikipedia": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Georgia",
-   "p_sim": 0.9573,
+   "p_sim": 0.9572,
    "rating": "Probable D"
   },
   {
@@ -9240,29 +9218,23 @@
     "structural": -12.59,
     "expert": -10.58,
     "poll_avg": 0.11,
-    "poll_weight": 0.14,
-    "mean": -10.0,
+    "poll_weight": 0.13,
+    "mean": -10.07,
     "race_sd": 4.25,
     "nat_sd": 2.0,
     "total_sd": 4.7,
-    "p_model": 0.0167
+    "p_model": 0.0161
    },
    "markets": {
-    "Kalshi": 0.1515
+    "Kalshi": 0.16
    },
    "market_urls": {
     "Kalshi": "https://kalshi.com/markets/senatela"
    },
-   "p_market": 0.1515,
-   "p_final": 0.0369,
+   "p_market": 0.16,
+   "p_final": 0.0376,
    "sentiment": null,
    "headlines": [
-    {
-     "title": "Louisiana U.S. Senate Election 2026: Latest Polls - The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRVVFb2tnMUp0UHlUTVpoV0dGU0FLMGxUaWxVTjJsYmJHS2VlX1hha1J4bzEzSUZLRXVLd25BV0Q0ZXNSUTVtWkNESi1Bc25KTF8zVE5IdTIzeHg4UUNfNU9Vd2xnRlZOcnJLdjVTOXhpczlWRXNQMXdiVzlGSWphdndqcGFfd2VBRUlFa256bw?oc=5",
-     "source": "The New York Times",
-     "date": "Tue, 08 Dec 2026 21:19:45 GMT"
-    },
     {
      "title": "Louisiana Elections: Who’s Leading In Prediction Markets? - Forbes",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRERuVTFyWlpqQWxkYUJFZDN4QlIyRkxNYzhnS0tSUmxRdkZtVG11NmNuaTBFNmhsUUgxazh4Y0M0TWhrYnpwT2hKMGxnMTJqWFlieHVVT21fWlctYjlTWUpvRFJhQ0xUa0otdVNQLUh6aVF6WVVNaFZLYjlqWENlaTVOVi1fdExzMDFzOVdLci0?oc=5",
@@ -9274,6 +9246,12 @@
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTHVodFlsNGlzN0gwVFp5bmZuVHRCeE44aFR5Y0twRnNkeWxZbmluNURLcEFGOWVEcVk1R2xyc3ltVnAxWkNVUUtwandGM2hYT1FMYXFiQnNvVXkwaGFMeXZFUEVPUk93MVFpYkktTVZiZFh2bnBicVRkbVYya1BaUmdhcjF3aHFLM1FNWHNrY2wxc3FQUjZmcjUwTFVKb1lNMXVBd3NkWTRzUWZyWUlVTmFwQkd5MUJnX0dxWjJEYXJJQTQ?oc=5",
      "source": "Washington Examiner",
      "date": "Wed, 09 Dec 2026 19:30:48 GMT"
+    },
+    {
+     "title": "Louisiana voters to fill two Congressional seats, decide school and municipal races - The Advocate",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNHZzc1BZSXNGaWw5eTdIYjZoRWNLcU9GRFpDdWxSYmVKY1RSS040N1ZDNkthYXp4Q2JvUWRJQ3ZXSHB5ZnFPVjJkY3VIUktWQ1huQzZFUkQtY01FWERJTDBqdXJHU1ctbTF5TTZLZlJEY2dGYWgyclN0VWFDUTRJdkI1bWtvMUlyekxyTVNDaXFrN0l0NWNTN2JBOTBOODRzSVhOc244bG9zMG9tZjk3dkVCM05fNmhSX3lOYVdpWmhqY0Z2dG1aOV9La0ZpclBzQW1WS2llVlZuREY4VHEyb19QdEJ0SkxfeEtTQzlZa3Q1UQ?oc=5",
+     "source": "The Advocate",
+     "date": "Sat, 12 Dec 2026 10:00:00 GMT"
     },
     {
      "title": "Cook Report: GOP Favored in 2027 Ky., La., Miss. Governor's Races - Newsmax",
@@ -9378,7 +9356,7 @@
      "population": "lv",
      "margin": 0.0,
      "adjusted": 0.0,
-     "weight": 0.03,
+     "weight": 0.028,
      "tier": "Sin calificación",
      "partisan": "DEM",
      "url": "",
@@ -9407,7 +9385,7 @@
      "population": "lv",
      "margin": 0.0,
      "adjusted": 0.7,
-     "weight": 0.022,
+     "weight": 0.021,
      "tier": "Manual B",
      "partisan": "DEM",
      "url": "",
@@ -9461,7 +9439,7 @@
    ],
    "n_polls": 3,
    "wikipedia": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Louisiana",
-   "p_sim": 0.0367,
+   "p_sim": 0.0374,
    "rating": "Seguro R"
   },
   {
@@ -9483,21 +9461,21 @@
     "structural": 6.21,
     "expert": 8.69,
     "poll_avg": 11.91,
-    "poll_weight": 0.7,
-    "mean": 10.58,
+    "poll_weight": 0.69,
+    "mean": 10.54,
     "race_sd": 3.35,
     "nat_sd": 2.0,
     "total_sd": 3.9,
-    "p_model": 0.9967
+    "p_model": 0.9965
    },
    "markets": {
-    "Kalshi": 0.703
+    "Kalshi": 0.6939
    },
    "market_urls": {
     "Kalshi": "https://kalshi.com/markets/senatenc"
    },
-   "p_market": 0.703,
-   "p_final": 0.9526,
+   "p_market": 0.6939,
+   "p_final": 0.9511,
    "sentiment": null,
    "headlines": [],
    "money": [],
@@ -9616,7 +9594,7 @@
      "population": "lv",
      "margin": 14.9,
      "adjusted": 13.5,
-     "weight": 0.184,
+     "weight": 0.175,
      "tier": "538 2.7/3",
      "partisan": null,
      "url": "https://pollstergraph.com/poll/exclusive-atlas-us-nc-20261101-senate",
@@ -9644,7 +9622,7 @@
      "population": "lv",
      "margin": 9.0,
      "adjusted": 10.6,
-     "weight": 0.092,
+     "weight": 0.088,
      "tier": "538 2.6/3",
      "partisan": null,
      "url": "https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-cooper-leads-whatley-by-9-points-as-election-day-nears",
@@ -9680,7 +9658,7 @@
      "population": "lv",
      "margin": 11.0,
      "adjusted": 11.4,
-     "weight": 0.101,
+     "weight": 0.096,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -9709,7 +9687,7 @@
      "population": "lv",
      "margin": 8.6,
      "adjusted": 13.0,
-     "weight": 0.049,
+     "weight": 0.047,
      "tier": "Manual B",
      "partisan": null,
      "url": "https://quantusinsights.org/polling/f/north-carolina-senate-cooper-holds-a-9-point-lead-over-whatley",
@@ -9745,7 +9723,7 @@
      "population": "lv",
      "margin": 7.0,
      "adjusted": 7.9,
-     "weight": 0.039,
+     "weight": 0.037,
      "tier": "Sin calificación",
      "partisan": "DEM",
      "url": "",
@@ -9774,7 +9752,7 @@
      "population": "lv",
      "margin": 13.8,
      "adjusted": 14.5,
-     "weight": 0.027,
+     "weight": 0.026,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "https://www.activote.net/polls/2026/nc-u-s-senate/",
@@ -9802,7 +9780,7 @@
      "population": "lv",
      "margin": 10.0,
      "adjusted": 9.8,
-     "weight": 0.035,
+     "weight": 0.033,
      "tier": "Manual B",
      "partisan": null,
      "url": "https://www.carolinajournal.com/polls/october-2026-coopers-lead-over-whatley-narrows-to-10-points-in-nc-senate-race/",
@@ -9838,7 +9816,7 @@
      "population": "lv",
      "margin": 14.0,
      "adjusted": 14.3,
-     "weight": 0.045,
+     "weight": 0.043,
      "tier": "538 2.5/3",
      "partisan": null,
      "url": "https://www.highpoint.edu/blog/2026/10/hpu-yougov-poll-north-carolina-likely-voters-weigh-in-on-u-s-senate-race-and-more/",
@@ -9874,7 +9852,7 @@
      "population": "lv",
      "margin": 14.0,
      "adjusted": 14.0,
-     "weight": 0.042,
+     "weight": 0.04,
      "tier": "538 2.8/3",
      "partisan": null,
      "url": "https://results.surveyusa.com/client/PollReport.aspx?g=0a876c84-9a95-4995-9218-82b1015f5d77",
@@ -9931,7 +9909,7 @@
      "population": "lv",
      "margin": 13.0,
      "adjusted": 12.8,
-     "weight": 0.035,
+     "weight": 0.034,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "https://eloncdn.blob.core.windows.net/eu3/sites/819/2026/10/Elon-Poll-news-release-10-20-26.pdf",
@@ -10003,7 +9981,7 @@
      "population": "lv",
      "margin": 7.0,
      "adjusted": 8.6,
-     "weight": 0.023,
+     "weight": 0.021,
      "tier": "538 2.6/3",
      "partisan": null,
      "url": "https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-cooper-s-lead-holds-at-7-points",
@@ -10104,7 +10082,7 @@
      "population": "lv",
      "margin": 11.0,
      "adjusted": 11.2,
-     "weight": 0.016,
+     "weight": 0.015,
      "tier": "538 1.5/3",
      "partisan": null,
      "url": "",
@@ -10133,7 +10111,7 @@
      "population": "lv",
      "margin": 10.0,
      "adjusted": 10.9,
-     "weight": 0.006,
+     "weight": 0.005,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "",
@@ -10162,7 +10140,7 @@
      "population": "lv",
      "margin": 8.0,
      "adjusted": 8.9,
-     "weight": 0.006,
+     "weight": 0.005,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "",
@@ -10191,7 +10169,7 @@
      "population": "rv",
      "margin": 11.0,
      "adjusted": 11.4,
-     "weight": 0.014,
+     "weight": 0.013,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -10220,7 +10198,7 @@
      "population": "lv",
      "margin": 13.0,
      "adjusted": 13.4,
-     "weight": 0.016,
+     "weight": 0.015,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -10245,7 +10223,7 @@
    ],
    "n_polls": 25,
    "wikipedia": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_North_Carolina",
-   "p_sim": 0.9578,
+   "p_sim": 0.9566,
    "rating": "Seguro D"
   },
   {
@@ -10267,17 +10245,17 @@
     "structural": -15.49,
     "expert": -9.17,
     "poll_avg": -3.45,
-    "poll_weight": 0.12,
-    "mean": -11.26,
+    "poll_weight": 0.11,
+    "mean": -11.32,
     "race_sd": 4.35,
     "nat_sd": 2.0,
     "total_sd": 4.79,
-    "p_model": 0.0094
+    "p_model": 0.0091
    },
    "markets": {},
    "market_urls": {},
    "p_market": null,
-   "p_final": 0.0094,
+   "p_final": 0.0091,
    "sentiment": null,
    "headlines": [
     {
@@ -10285,6 +10263,12 @@
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVkJGZzc0MUFpcXQ4ZlRGaUJzRERfM0g5RlZkZmZqRDZNZjFfaU92MkYyN2RaOXVWcXhlTGl3dFNCSGRjZ1N5XzNyOG5kNkd5czBnOTdjcFIzVm1EUnRMRzNmVVlFbmxuVmI2TnhRWkpOZzBEM29wN2hocEZFSENjbUpFTVUzMUZwRF9Gc1dEcmx1cmJxZTB4Zzd4bFJyWkE1VkQ3QlBwMnAxNld0cFFTc2Nn?oc=5",
      "source": "C-SPAN",
      "date": "Thu, 10 Dec 2026 19:35:22 GMT"
+    },
+    {
+     "title": "In farewell address, Hyde-Smith says Senate seat ‘belongs to the people of Mississippi’ - Mississippi Today",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbVdrcG55clZfQjFZMGtxSzBYVTU1X00xbHI3cTZjbGlfMG44X1d1aTJYVlRqbk9xSHpDS3M4UVBmZWNyMTNZWnJnNk00S2RvZmdBWnhRVTI5N003OUxtSmFVdUhRUGtyS2tFZ3RaVlUxRzhxY0NubkVpOF9CQmNWZzRoaDVNdFU?oc=5",
+     "source": "Mississippi Today",
+     "date": "Fri, 11 Dec 2026 19:30:11 GMT"
     },
     {
      "title": "Outgoing US Sen. Cindy Hyde-Smith thanks Mississippians - WAPT",
@@ -10297,12 +10281,6 @@
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT2R0R0FFWUVXRVF4RHFUSWEtV3k1NXZaQlhTRlNyOXB5bnlfOHRDd2g3VHZlOTRGVVJMMnJHWnRlcUFGZ09qcUk4bTBlRER0V1cyMlowZmVLQ3k3M2RtZWdJaDRUdm93SWF1d21BcXVRLWMwb0xBS1pheDZSc1NndVNITk5KYWU3TmRQS2hIOVFTZWfSAacBQVVfeXFMTWVJZDZPeW56LXFsQ0E2ZDh2VVhyaTNmV2o5ZzI1ZlpnU0Nxa19vajZza1dNdVFTdjU2LUhyYzF3NmRlTnJTU0poanNKRlJqQV9hekxMVkN3R0tHVERaeHZHRkVRRFlPdkNNQkRaVXJZajVyT21OQkVsZHg4bG9pakh0eEpOeDV0NE4xVHVscENpb1RXOURjUjFvS1dJQnd3M3o3bzg4dW8?oc=5",
      "source": "WLBT",
      "date": "Fri, 11 Dec 2026 04:21:00 GMT"
-    },
-    {
-     "title": "In farewell address, Hyde-Smith says Senate seat ‘belongs to the people of Mississippi’ - News From The States",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRU5haTlObl93SURleUVuUEw5RHpZclVtSEVwTDRybkJmNVRJWXdwdVA2UmpTZW5BQUNudXkyYnJfY2ZxbU4wMUVYcDhOdDJQTnVTZUJ0RHJFZE9FYm5mYWJqZmtUR19KNVBQaXJsUFhrek11SHpqdEFaRkJLZjdoYU44YVhfbklWM21ETUpPaktwNVhCZHdtbTczaGhXTVJWLWFuT2pLRjNCVzYxNkVGTEwtYw?oc=5",
-     "source": "News From The States",
-     "date": "Fri, 11 Dec 2026 19:30:11 GMT"
     },
     {
      "title": "Colom’s Senate win in Mississippi showed voters want substance over bluster - Dallas News",
@@ -10401,7 +10379,7 @@
      "population": "lv",
      "margin": -3.0,
      "adjusted": -3.4,
-     "weight": 0.027,
+     "weight": 0.026,
      "tier": "538 1.4/3",
      "partisan": "DEM",
      "url": "",
@@ -10430,7 +10408,7 @@
      "population": "lv",
      "margin": -4.0,
      "adjusted": -3.6,
-     "weight": 0.02,
+     "weight": 0.019,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "https://drive.google.com/file/d/16nLOQEszQimue_N2O6G42brKUXopDLcu/view",
@@ -10453,7 +10431,7 @@
    ],
    "n_polls": 2,
    "wikipedia": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Mississippi",
-   "p_sim": 0.0127,
+   "p_sim": 0.0126,
    "rating": "Seguro R"
   },
   {
@@ -10475,17 +10453,17 @@
     "structural": -13.49,
     "expert": -11.5,
     "poll_avg": -9.19,
-    "poll_weight": 0.25,
-    "mean": -11.66,
+    "poll_weight": 0.24,
+    "mean": -11.69,
     "race_sd": 3.68,
     "nat_sd": 2.0,
     "total_sd": 4.19,
-    "p_model": 0.0027
+    "p_model": 0.0026
    },
    "markets": {},
    "market_urls": {},
    "p_market": null,
-   "p_final": 0.0027,
+   "p_final": 0.0026,
    "sentiment": null,
    "headlines": [],
    "money": [],
@@ -10629,7 +10607,7 @@
      "population": "a",
      "margin": -4.0,
      "adjusted": -5.1,
-     "weight": 0.036,
+     "weight": 0.034,
      "tier": "538 1.5/3",
      "partisan": null,
      "url": "https://www.msubillings.edu/class/nams/polls/2026-mountain-states-poll-report.pdf",
@@ -10665,7 +10643,7 @@
      "population": "lv",
      "margin": -17.0,
      "adjusted": -12.6,
-     "weight": 0.034,
+     "weight": 0.032,
      "tier": "Manual B",
      "partisan": null,
      "url": "https://quantusinsights.org/polling/f/montana-senate-alme-leads-by-16-as-bodnar-consolidates",
@@ -10735,7 +10713,7 @@
      "population": "lv",
      "margin": 2.0,
      "adjusted": -3.6,
-     "weight": 0.006,
+     "weight": 0.005,
      "tier": "538 1.1/3",
      "partisan": "DEM",
      "url": "",
@@ -10833,7 +10811,7 @@
      "population": "lv",
      "margin": -12.0,
      "adjusted": -11.5,
-     "weight": 0.006,
+     "weight": 0.005,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "",
@@ -10863,7 +10841,7 @@
    ],
    "n_polls": 8,
    "wikipedia": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Montana",
-   "p_sim": 0.0068,
+   "p_sim": 0.0066,
    "rating": "Seguro R"
   },
   {
@@ -11113,8 +11091,8 @@
     "structural": 20.31,
     "expert": 15.0,
     "poll_avg": 13.14,
-    "poll_weight": 0.28,
-    "mean": 16.38,
+    "poll_weight": 0.27,
+    "mean": 16.43,
     "race_sd": 4.15,
     "nat_sd": 2.0,
     "total_sd": 4.61,
@@ -11220,7 +11198,7 @@
      "population": "lv",
      "margin": 12.0,
      "adjusted": 12.5,
-     "weight": 0.079,
+     "weight": 0.075,
      "tier": "538 2.1/3",
      "partisan": null,
      "url": "",
@@ -11249,7 +11227,7 @@
      "population": "lv",
      "margin": 11.2,
      "adjusted": 11.9,
-     "weight": 0.031,
+     "weight": 0.03,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "https://www.activote.net/polls/2026/il-u-s-senate/",
@@ -11277,7 +11255,7 @@
      "population": "lv",
      "margin": 17.0,
      "adjusted": 17.7,
-     "weight": 0.019,
+     "weight": 0.018,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "https://www.activote.net/polls/2026/il-u-s-senate/",
@@ -11351,8 +11329,8 @@
     "structural": -21.09,
     "expert": -15.0,
     "poll_avg": -12.94,
-    "poll_weight": 0.3,
-    "mean": -16.49,
+    "poll_weight": 0.29,
+    "mean": -16.55,
     "race_sd": 4.04,
     "nat_sd": 2.0,
     "total_sd": 4.51,
@@ -11365,7 +11343,7 @@
     "Kalshi": "https://kalshi.com/markets/senateal"
    },
    "p_market": 0.0923,
-   "p_final": 0.014,
+   "p_final": 0.0139,
    "sentiment": null,
    "headlines": [],
    "money": [],
@@ -11463,7 +11441,7 @@
      "population": "lv",
      "margin": -8.0,
      "adjusted": -9.0,
-     "weight": 0.075,
+     "weight": 0.072,
      "tier": "538 2.4/3",
      "partisan": null,
      "url": "https://www.chismstrategies.com/field-notes/new-alabama-poll-governors-race-a-toss-up-as-tuberville-edges-jones-48--45",
@@ -11491,7 +11469,7 @@
      "population": "lv",
      "margin": -15.0,
      "adjusted": -14.6,
-     "weight": 0.042,
+     "weight": 0.04,
      "tier": "538 2.1/3",
      "partisan": null,
      "url": "https://aldailynews.com/poll-barry-moore-leads-everett-wess-in-u-s-senate-race/",
@@ -11519,7 +11497,7 @@
      "population": "lv",
      "margin": -21.0,
      "adjusted": -19.4,
-     "weight": 0.027,
+     "weight": 0.026,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "https://www.al.com/politics/2026/10/gop-faces-election-downturn-but-theres-no-blue-wave-for-alabama-democrats-poll-shows.html",
@@ -11575,6 +11553,218 @@
    "rating": "Seguro R"
   },
   {
+   "id": "sen-nm",
+   "state": "NM",
+   "name": "New Mexico",
+   "special": false,
+   "region": "West",
+   "seat_held_by": "D",
+   "candidates": {
+    "D": "Ben Ray Luján",
+    "R": "Larry Marker",
+    "I": null
+   },
+   "side": "D",
+   "pres_2024_margin": 6.0,
+   "est": {
+    "prior": 15.91,
+    "structural": 17.41,
+    "expert": 14.42,
+    "poll_avg": 18.45,
+    "poll_weight": 0.28,
+    "mean": 16.61,
+    "race_sd": 4.18,
+    "nat_sd": 2.0,
+    "total_sd": 4.63,
+    "p_model": 0.9998
+   },
+   "markets": {},
+   "market_urls": {},
+   "p_market": null,
+   "p_final": 0.9998,
+   "sentiment": null,
+   "headlines": [],
+   "money": [],
+   "experts": [
+    {
+     "source": "Cook Political Report",
+     "rating": "Solid D",
+     "as_of": "November 2, 2026",
+     "points": 15.0
+    },
+    {
+     "source": "Decision Desk HQ",
+     "rating": "Safe D",
+     "as_of": "November 3, 2026",
+     "points": 15.0
+    },
+    {
+     "source": "The Economist",
+     "rating": "Safe D",
+     "as_of": "November 3, 2026",
+     "points": 15.0
+    },
+    {
+     "source": "FiftyPlusOne",
+     "rating": "Safe D",
+     "as_of": "November 3, 2026",
+     "points": 15.0
+    },
+    {
+     "source": "Fox News",
+     "rating": "Solid D",
+     "as_of": "November 1, 2026",
+     "points": 15.0
+    },
+    {
+     "source": "Inside Elections",
+     "rating": "Solid D",
+     "as_of": "October 29, 2026",
+     "points": 15.0
+    },
+    {
+     "source": "MS NOW",
+     "rating": "Safe D",
+     "as_of": "October 29, 2026",
+     "points": 15.0
+    },
+    {
+     "source": "NBC News",
+     "rating": "Solid D",
+     "as_of": "November 3, 2026",
+     "points": 15.0
+    },
+    {
+     "source": "RealClearPolitics",
+     "rating": "Likely D",
+     "as_of": "November 2, 2026",
+     "points": 8.0
+    },
+    {
+     "source": "Sabato's Crystal Ball",
+     "rating": "Safe D",
+     "as_of": "November 2, 2026",
+     "points": 15.0
+    },
+    {
+     "source": "Silver Bulletin",
+     "rating": "Solid D",
+     "as_of": "November 3, 2026",
+     "points": 15.0
+    },
+    {
+     "source": "Split Ticket",
+     "rating": "Safe D",
+     "as_of": "November 2, 2026",
+     "points": 15.0
+    }
+   ],
+   "aggregates": [
+    {
+     "source": "270toWin",
+     "margin": 19.0,
+     "updated": "November 2, 2026"
+    },
+    {
+     "source": "Silver Bulletin",
+     "margin": 17.0,
+     "updated": "November 3, 2026"
+    }
+   ],
+   "polls": [
+    {
+     "pollster": "Research Co.",
+     "end_date": "2026-11-02",
+     "n": 450,
+     "population": "lv",
+     "margin": 19.0,
+     "adjusted": 19.5,
+     "weight": 0.075,
+     "tier": "538 2.1/3",
+     "partisan": null,
+     "url": "",
+     "answers": [
+      {
+       "choice": "Ben Ray Luján",
+       "pct": 56.0,
+       "party": "D"
+      },
+      {
+       "choice": "Larry Marker",
+       "pct": 37.0,
+       "party": "R"
+      }
+     ],
+     "sources": [
+      "wikipedia"
+     ],
+     "verified": false,
+     "side": "D"
+    },
+    {
+     "pollster": "Research & Polling Inc.",
+     "end_date": "2026-10-09",
+     "n": 1125,
+     "population": "lv",
+     "margin": 16.0,
+     "adjusted": 16.5,
+     "weight": 0.036,
+     "tier": "538 2.1/3",
+     "partisan": null,
+     "url": "",
+     "answers": [
+      {
+       "choice": "Ben Ray Luján",
+       "pct": 53.0,
+       "party": "D"
+      },
+      {
+       "choice": "Larry Marker",
+       "pct": 37.0,
+       "party": "R"
+      }
+     ],
+     "sources": [
+      "wikipedia"
+     ],
+     "verified": false,
+     "side": "D"
+    },
+    {
+     "pollster": "SurveyUSA",
+     "end_date": "2026-09-30",
+     "n": 576,
+     "population": "lv",
+     "margin": 18.0,
+     "adjusted": 18.0,
+     "weight": 0.022,
+     "tier": "538 2.8/3",
+     "partisan": null,
+     "url": "https://results.surveyusa.com/client/PollReport.aspx?g=6e6ded19-6ad8-4379-8fa9-6a15dfa99052",
+     "answers": [
+      {
+       "choice": "Ben Ray Luján",
+       "pct": 54.0
+      },
+      {
+       "choice": "Larry Marker",
+       "pct": 36.0
+      }
+     ],
+     "sources": [
+      "votehub",
+      "wikipedia"
+     ],
+     "verified": true,
+     "side": "D"
+    }
+   ],
+   "n_polls": 3,
+   "wikipedia": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Mexico",
+   "p_sim": 0.9976,
+   "rating": "Seguro D"
+  },
+  {
    "id": "sen-sd",
    "state": "SD",
    "name": "South Dakota",
@@ -11593,8 +11783,8 @@
     "structural": -24.79,
     "expert": -14.42,
     "poll_avg": -11.43,
-    "poll_weight": 0.38,
-    "mean": -16.53,
+    "poll_weight": 0.36,
+    "mean": -16.62,
     "race_sd": 3.72,
     "nat_sd": 2.0,
     "total_sd": 4.22,
@@ -11706,7 +11896,7 @@
      "population": "lv",
      "margin": 2.0,
      "adjusted": -3.6,
-     "weight": 0.016,
+     "weight": 0.015,
      "tier": "538 1.1/3",
      "partisan": "DEM",
      "url": "https://concordpublicopinionpartners.org/polls/south-dakota-ge-2026-oct26",
@@ -11734,7 +11924,7 @@
      "population": "lv",
      "margin": -8.0,
      "adjusted": -6.6,
-     "weight": 0.078,
+     "weight": 0.075,
      "tier": "538 2.9/3",
      "partisan": null,
      "url": "https://www.keloland.com/keloland-com-original/keloland-poll-rounds-leads-bengs-at-8-trump-approval-down/amp/",
@@ -11762,7 +11952,7 @@
      "population": "lv",
      "margin": -22.0,
      "adjusted": -17.6,
-     "weight": 0.035,
+     "weight": 0.033,
      "tier": "Manual B",
      "partisan": null,
      "url": "https://www.semafor.com/article/10/21/2026/poll-shows-big-lead-for-south-dakota-republican-rounds",
@@ -11848,7 +12038,7 @@
      "population": "lv",
      "margin": -19.0,
      "adjusted": -17.5,
-     "weight": 0.041,
+     "weight": 0.039,
      "tier": "538 2.6/3",
      "partisan": null,
      "url": "https://www.sdnewswatch.org/south-dakota-poll-us-senate-rounds-bengs",
@@ -11876,7 +12066,7 @@
      "population": "lv",
      "margin": 1.0,
      "adjusted": -4.6,
-     "weight": 0.006,
+     "weight": 0.005,
      "tier": "538 1.1/3",
      "partisan": "DEM",
      "url": "",
@@ -11905,7 +12095,7 @@
      "population": "lv",
      "margin": -6.0,
      "adjusted": -7.1,
-     "weight": 0.009,
+     "weight": 0.008,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "",
@@ -11932,218 +12122,6 @@
    "wikipedia": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_South_Dakota",
    "p_sim": 0.001,
    "rating": "Seguro R"
-  },
-  {
-   "id": "sen-nm",
-   "state": "NM",
-   "name": "New Mexico",
-   "special": false,
-   "region": "West",
-   "seat_held_by": "D",
-   "candidates": {
-    "D": "Ben Ray Luján",
-    "R": "Larry Marker",
-    "I": null
-   },
-   "side": "D",
-   "pres_2024_margin": 6.0,
-   "est": {
-    "prior": 15.91,
-    "structural": 17.41,
-    "expert": 14.42,
-    "poll_avg": 18.45,
-    "poll_weight": 0.29,
-    "mean": 16.64,
-    "race_sd": 4.18,
-    "nat_sd": 2.0,
-    "total_sd": 4.63,
-    "p_model": 0.9998
-   },
-   "markets": {},
-   "market_urls": {},
-   "p_market": null,
-   "p_final": 0.9998,
-   "sentiment": null,
-   "headlines": [],
-   "money": [],
-   "experts": [
-    {
-     "source": "Cook Political Report",
-     "rating": "Solid D",
-     "as_of": "November 2, 2026",
-     "points": 15.0
-    },
-    {
-     "source": "Decision Desk HQ",
-     "rating": "Safe D",
-     "as_of": "November 3, 2026",
-     "points": 15.0
-    },
-    {
-     "source": "The Economist",
-     "rating": "Safe D",
-     "as_of": "November 3, 2026",
-     "points": 15.0
-    },
-    {
-     "source": "FiftyPlusOne",
-     "rating": "Safe D",
-     "as_of": "November 3, 2026",
-     "points": 15.0
-    },
-    {
-     "source": "Fox News",
-     "rating": "Solid D",
-     "as_of": "November 1, 2026",
-     "points": 15.0
-    },
-    {
-     "source": "Inside Elections",
-     "rating": "Solid D",
-     "as_of": "October 29, 2026",
-     "points": 15.0
-    },
-    {
-     "source": "MS NOW",
-     "rating": "Safe D",
-     "as_of": "October 29, 2026",
-     "points": 15.0
-    },
-    {
-     "source": "NBC News",
-     "rating": "Solid D",
-     "as_of": "November 3, 2026",
-     "points": 15.0
-    },
-    {
-     "source": "RealClearPolitics",
-     "rating": "Likely D",
-     "as_of": "November 2, 2026",
-     "points": 8.0
-    },
-    {
-     "source": "Sabato's Crystal Ball",
-     "rating": "Safe D",
-     "as_of": "November 2, 2026",
-     "points": 15.0
-    },
-    {
-     "source": "Silver Bulletin",
-     "rating": "Solid D",
-     "as_of": "November 3, 2026",
-     "points": 15.0
-    },
-    {
-     "source": "Split Ticket",
-     "rating": "Safe D",
-     "as_of": "November 2, 2026",
-     "points": 15.0
-    }
-   ],
-   "aggregates": [
-    {
-     "source": "270toWin",
-     "margin": 19.0,
-     "updated": "November 2, 2026"
-    },
-    {
-     "source": "Silver Bulletin",
-     "margin": 17.0,
-     "updated": "November 3, 2026"
-    }
-   ],
-   "polls": [
-    {
-     "pollster": "Research Co.",
-     "end_date": "2026-11-02",
-     "n": 450,
-     "population": "lv",
-     "margin": 19.0,
-     "adjusted": 19.5,
-     "weight": 0.079,
-     "tier": "538 2.1/3",
-     "partisan": null,
-     "url": "",
-     "answers": [
-      {
-       "choice": "Ben Ray Luján",
-       "pct": 56.0,
-       "party": "D"
-      },
-      {
-       "choice": "Larry Marker",
-       "pct": 37.0,
-       "party": "R"
-      }
-     ],
-     "sources": [
-      "wikipedia"
-     ],
-     "verified": false,
-     "side": "D"
-    },
-    {
-     "pollster": "Research & Polling Inc.",
-     "end_date": "2026-10-09",
-     "n": 1125,
-     "population": "lv",
-     "margin": 16.0,
-     "adjusted": 16.5,
-     "weight": 0.038,
-     "tier": "538 2.1/3",
-     "partisan": null,
-     "url": "",
-     "answers": [
-      {
-       "choice": "Ben Ray Luján",
-       "pct": 53.0,
-       "party": "D"
-      },
-      {
-       "choice": "Larry Marker",
-       "pct": 37.0,
-       "party": "R"
-      }
-     ],
-     "sources": [
-      "wikipedia"
-     ],
-     "verified": false,
-     "side": "D"
-    },
-    {
-     "pollster": "SurveyUSA",
-     "end_date": "2026-09-30",
-     "n": 576,
-     "population": "lv",
-     "margin": 18.0,
-     "adjusted": 18.0,
-     "weight": 0.023,
-     "tier": "538 2.8/3",
-     "partisan": null,
-     "url": "https://results.surveyusa.com/client/PollReport.aspx?g=6e6ded19-6ad8-4379-8fa9-6a15dfa99052",
-     "answers": [
-      {
-       "choice": "Ben Ray Luján",
-       "pct": 54.0
-      },
-      {
-       "choice": "Larry Marker",
-       "pct": 36.0
-      }
-     ],
-     "sources": [
-      "votehub",
-      "wikipedia"
-     ],
-     "verified": true,
-     "side": "D"
-    }
-   ],
-   "n_polls": 3,
-   "wikipedia": "https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Mexico",
-   "p_sim": 0.9976,
-   "rating": "Seguro D"
   },
   {
    "id": "sen-ky",
@@ -12278,8 +12256,8 @@
     "structural": -23.19,
     "expert": -15.0,
     "poll_avg": -10.97,
-    "poll_weight": 0.15,
-    "mean": -17.89,
+    "poll_weight": 0.14,
+    "mean": -17.94,
     "race_sd": 3.95,
     "nat_sd": 2.0,
     "total_sd": 4.42,
@@ -12385,7 +12363,7 @@
      "population": "lv",
      "margin": -16.0,
      "adjusted": -14.2,
-     "weight": 0.013,
+     "weight": 0.012,
      "tier": "Sin calificación",
      "partisan": "REP",
      "url": "https://www.grayhouse.com/post/arkansas-senate-poll-october-2026-cotton",
@@ -12417,7 +12395,7 @@
      "population": "lv",
      "margin": -14.0,
      "adjusted": -12.2,
-     "weight": 0.012,
+     "weight": 0.011,
      "tier": "Sin calificación",
      "partisan": "REP",
      "url": "",
@@ -12446,7 +12424,7 @@
      "population": "lv",
      "margin": -9.0,
      "adjusted": -9.4,
-     "weight": 0.028,
+     "weight": 0.026,
      "tier": "538 0.9/3",
      "partisan": null,
      "url": "https://talkbusiness.net/2026/10/poll-cotton-takes-lead-over-shoffner/",
@@ -12528,8 +12506,8 @@
     "structural": -22.29,
     "expert": -15.0,
     "poll_avg": -18.2,
-    "poll_weight": 0.21,
-    "mean": -18.55,
+    "poll_weight": 0.2,
+    "mean": -18.56,
     "race_sd": 5.0,
     "nat_sd": 2.0,
     "total_sd": 5.39,
@@ -12625,7 +12603,7 @@
      "population": "lv",
      "margin": -20.0,
      "adjusted": -18.2,
-     "weight": 0.091,
+     "weight": 0.087,
      "tier": "538 1.8/3",
      "partisan": null,
      "url": "",
@@ -12672,8 +12650,8 @@
     "structural": 22.41,
     "expert": 15.0,
     "poll_avg": 20.34,
-    "poll_weight": 0.35,
-    "mean": 19.28,
+    "poll_weight": 0.34,
+    "mean": 19.26,
     "race_sd": 3.99,
     "nat_sd": 2.0,
     "total_sd": 4.46,
@@ -12784,7 +12762,7 @@
      "population": "lv",
      "margin": 21.0,
      "adjusted": 20.9,
-     "weight": 0.031,
+     "weight": 0.03,
      "tier": "538 1.5/3",
      "partisan": "DEM",
      "url": "",
@@ -12813,7 +12791,7 @@
      "population": "lv",
      "margin": 22.0,
      "adjusted": 22.5,
-     "weight": 0.079,
+     "weight": 0.075,
      "tier": "538 2.1/3",
      "partisan": null,
      "url": "",
@@ -12842,7 +12820,7 @@
      "population": "lv",
      "margin": 18.0,
      "adjusted": 18.5,
-     "weight": 0.065,
+     "weight": 0.061,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -13268,7 +13246,7 @@
     "expert": -15.0,
     "poll_avg": -7.87,
     "poll_weight": 0.13,
-    "mean": -21.45,
+    "mean": -21.55,
     "race_sd": 4.27,
     "nat_sd": 2.0,
     "total_sd": 4.71,
@@ -13370,7 +13348,7 @@
      "population": "lv",
      "margin": -6.0,
      "adjusted": -6.4,
-     "weight": 0.035,
+     "weight": 0.034,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "",
@@ -13428,7 +13406,7 @@
      "population": "lv",
      "margin": -25.0,
      "adjusted": -19.0,
-     "weight": 0.004,
+     "weight": 0.003,
      "tier": "Sin calificación",
      "partisan": "REP",
      "url": "",
@@ -13533,8 +13511,8 @@
     "structural": 25.21,
     "expert": 15.0,
     "poll_avg": 31.26,
-    "poll_weight": 0.32,
-    "mean": 23.66,
+    "poll_weight": 0.31,
+    "mean": 23.54,
     "race_sd": 4.1,
     "nat_sd": 2.0,
     "total_sd": 4.56,
@@ -13646,7 +13624,7 @@
      "population": "lv",
      "margin": 31.0,
      "adjusted": 32.0,
-     "weight": 0.087,
+     "weight": 0.083,
      "tier": "538 2.6/3",
      "partisan": null,
      "url": "https://scholars.unh.edu/survey_center_polls/1015/",
@@ -13678,7 +13656,7 @@
      "population": "lv",
      "margin": 34.0,
      "adjusted": 35.4,
-     "weight": 0.045,
+     "weight": 0.043,
      "tier": "538 2.9/3",
      "partisan": null,
      "url": "",
@@ -13707,7 +13685,7 @@
      "population": "lv",
      "margin": 23.0,
      "adjusted": 24.6,
-     "weight": 0.021,
+     "weight": 0.02,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "https://salve.edu/news/news-listing/pell-center-survey-foulkes-leads-governors-race-11-points-lieutenant-governor-contest-deadlocked",
@@ -13739,7 +13717,7 @@
      "population": "lv",
      "margin": 20.0,
      "adjusted": 21.0,
-     "weight": 0.011,
+     "weight": 0.01,
      "tier": "538 2.6/3",
      "partisan": null,
      "url": "https://scholars.unh.edu/survey_center_polls/1009/",
@@ -14017,7 +13995,7 @@
     "structural": 36.61,
     "expert": 15.0,
     "poll_avg": 26.22,
-    "poll_weight": 0.5,
+    "poll_weight": 0.49,
     "mean": 26.01,
     "race_sd": 3.57,
     "nat_sd": 2.0,
@@ -14135,7 +14113,7 @@
      "population": "lv",
      "margin": 21.0,
      "adjusted": 22.0,
-     "weight": 0.095,
+     "weight": 0.091,
      "tier": "538 2.6/3",
      "partisan": null,
      "url": "https://scholars.unh.edu/survey_center_polls/1014/",
@@ -14171,7 +14149,7 @@
      "population": "lv",
      "margin": 29.0,
      "adjusted": 29.2,
-     "weight": 0.066,
+     "weight": 0.063,
      "tier": "538 2.9/3",
      "partisan": null,
      "url": "https://www.uml.edu/news/press-releases/2026/102826-new-england-polls.aspx",
@@ -14198,7 +14176,7 @@
      "population": "lv",
      "margin": 29.0,
      "adjusted": 29.4,
-     "weight": 0.032,
+     "weight": 0.03,
      "tier": "Sin calificación",
      "partisan": null,
      "url": "",
@@ -14227,7 +14205,7 @@
      "population": "lv",
      "margin": 28.0,
      "adjusted": 27.8,
-     "weight": 0.053,
+     "weight": 0.051,
      "tier": "538 2.9/3",
      "partisan": null,
      "url": "https://www.suffolk.edu/academics/research-at-suffolk/political-research-center/polls/massachusetts#collapse-October-20-2026-Massachusetts-Governor-and-US-Senate-Statewide-and-Bellwether-with-The-Boston-Globe",
@@ -14263,7 +14241,7 @@
      "population": "rv",
      "margin": 27.0,
      "adjusted": 26.8,
-     "weight": 0.036,
+     "weight": 0.034,
      "tier": "538 2.4/3",
      "partisan": null,
      "url": "https://www.umass.edu/poll/about/reports/2026-10-massachusetts-public-opinion-poll",
@@ -14298,7 +14276,7 @@
      "population": "rv",
      "margin": 27.0,
      "adjusted": 26.8,
-     "weight": 0.042,
+     "weight": 0.04,
      "tier": "538 3.0/3",
      "partisan": null,
      "url": "",
@@ -14327,7 +14305,7 @@
      "population": "lv",
      "margin": 26.0,
      "adjusted": 26.0,
-     "weight": 0.019,
+     "weight": 0.018,
      "tier": "538 2.8/3",
      "partisan": null,
      "url": "https://commonwealthbeacon.org/wp-content/uploads/2026/09/Topline-2026-09-CWB-Ballot-Questions-TUES-RELEASE.pdf",
@@ -15136,9 +15114,9 @@
    "quality": 0.502,
    "aapor_roper": false,
    "hist_bias": "+1.6",
-   "polls": 17,
+   "polls": 16,
    "races": 10,
-   "house_effect": -2.55
+   "house_effect": -2.46
   },
   {
    "name": "Rasmussen Reports",
@@ -15208,7 +15186,7 @@
    "hist_bias": "+0.6",
    "polls": 10,
    "races": 8,
-   "house_effect": -3.19
+   "house_effect": -3.18
   },
   {
    "name": "The New York Times/Siena University",
@@ -15288,7 +15266,7 @@
    "hist_bias": "+0.4",
    "polls": 7,
    "races": 5,
-   "house_effect": 5.56
+   "house_effect": 5.57
   },
   {
    "name": "Suffolk University",
@@ -15428,7 +15406,7 @@
    "hist_bias": "-1.1",
    "polls": 4,
    "races": 4,
-   "house_effect": -0.25
+   "house_effect": -0.24
   },
   {
    "name": "The Washington Post/George Mason University School of Policy and Government",
@@ -15548,7 +15526,7 @@
    "hist_bias": "-1.2",
    "polls": 2,
    "races": 1,
-   "house_effect": 0.16
+   "house_effect": 0.17
   },
   {
    "name": "Guidant Polling and Strategy",
@@ -16148,7 +16126,7 @@
    "hist_bias": "-0.1",
    "polls": 1,
    "races": 1,
-   "house_effect": -0.47
+   "house_effect": -0.48
   },
   {
    "name": "MassINC Polling Group",
@@ -16333,9 +16311,9 @@
  ],
  "ratings_source": "538",
  "counts": {
-  "polls_total": 419,
+  "polls_total": 418,
   "polls_verified": 139,
-  "polls_raw": 621,
+  "polls_raw": 620,
   "experts": 438
  },
  "source_registry": [
@@ -16365,7 +16343,7 @@
      "what": "Tablas mantenidas por editores con cita a cada encuesta original. Segunda fuente independiente para verificar y completar VoteHub. Se lee por la API oficial de MediaWiki.",
      "status": {
       "ok": true,
-      "records": 420
+      "records": 419
      }
     },
     {
@@ -16745,8 +16723,8 @@
      "license": "Uso libre con atribución",
      "what": "Tono y volumen de miles de medios de EE. UU.",
      "status": {
-      "ok": false,
-      "records": 0
+      "ok": true,
+      "records": 1
      }
     },
     {
