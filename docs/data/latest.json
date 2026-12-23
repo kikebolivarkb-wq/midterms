@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:32+00:00",
+ "generated_at": "2026-12-23T10:19+00:00",
  "as_of": "2026-12-23",
  "days_left": 0,
  "live_data": true,
@@ -1572,12 +1572,6 @@
    "sentiment": null,
    "headlines": [
     {
-     "title": "November 3, 2026 Election Results: Adam Hamilton defeats U.S. Sen. Roger Marshall - KMBC",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU3VPVzZsd3dOU2FYZjZJeU9XMzZGNGdqTnhNYm45REEyWFdOVDRyUUFNWE0zX0lKazJNYnlsNUNpTTN2YmNIdDNSa3V2T2I0TU9ESGIyazQ1LU9xazdIX0VnTnRkRVdHb2lHelV5d1JETkxmckpidElXekJBa2NaS2pUdG5DQkwtYWdnanFXd1hlc3oxVzE4Ylpn?oc=5",
-     "source": "KMBC",
-     "date": "Thu, 17 Dec 2026 18:30:00 GMT"
-    },
-    {
      "title": "'Fighting for people, not policy\": Sen. Roger Marshall gives farewell speech on Senate floor - KCTV",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZzhHU0JkZmdYUEZDQk11bnZ5VmRibHpKWDM3ekM0OHJ2VjBYVHdrQlE0ZjFaRGNVRXhLeXA5azhKdFlxVklUcTBSWmJZam1ibnNuX0hEYVNsNXdfWHNJX2V6aVRrSFJ0a1BnQU96djdrUFhaSjBtcGFEX0JHU3BRRC1MSU1TTTR4cl9FRE5FVHNkTHZSb2xJQ1daQ19uTklYUVE0dW1kNXRNN281S2Jya252M1JsdmptaklwQw?oc=5",
      "source": "KCTV",
@@ -1596,10 +1590,16 @@
      "date": "Tue, 22 Dec 2026 10:06:00 GMT"
     },
     {
-     "title": "Former Kansas mayor who illegally voted as a noncitizen is pardoned by the governor - Gulf Coast News and Weather",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeGJ0UGgwSy1qUUZTZXp0aWdDNmhteEdDRXpLUGRuemF5REEySDk0WnZ5aExwTFdhSUx6R214a21JM1liZ3BCUFFtV0ppTkZOdlZnRVNFLXNBcGFzblFZSER2RTh1VVN1blpkMTlOZ2dFZGc0Y04tOEZnOGNyWnJkVUdGOVU2YzJlTkNORXRkTFNMeFNTbzRtYWpTRnNHSVpQd3RGd19fLUpnaVYzMnJadWZsYmU?oc=5",
-     "source": "Gulf Coast News and Weather",
+     "title": "Former Kansas mayor who illegally voted as a noncitizen is pardoned by the governor - KOCO",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeU04bVJfV3lrbHQzRWJ0bDBVRy1NNW1jWGVEb0YtbzZSaGNBZEJlcUxlbUJHUWh3WlNZRVlLU3JmSmxwZVhvS3c2MjlPOGVKZ3FFRnBNR0diNHprWjZwZEJQR2FBNFVCak9xUWdDZm94ZWJ3c0lXYXIwTC15NFJ6NTlvelNPb19majJWQjY3cWk2SUphaWRzX3d0TTdVMVJOUmhiYw?oc=5",
+     "source": "KOCO",
      "date": "Tue, 22 Dec 2026 23:43:00 GMT"
+    },
+    {
+     "title": "Sen. Roger Marshall celebrates the passage of the farm bill in his farewell speech, toasts senators with a glass of milk - AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYklMTkZMUHEzYjFhSTlnV3RKOEdrWkVrelM1WU85UXZJY0lWTzZseW40dVZEVmdIVHgtNkY2cWJxXy1BcjlEM282QUFfYTRWemZzMkNESWJ0dDNhamdicE9ndm5JNUhOMHl6QlZaaW9qMG9iNTgzNGZ0bjhDMUJqM0tHdl9sUnRU?oc=5",
+     "source": "AOL.com",
+     "date": "Sat, 19 Dec 2026 04:56:00 GMT"
     }
    ],
    "money": [],
@@ -2285,7 +2285,14 @@
    },
    "p_market": 0.3723,
    "p_final": 0.3666,
-   "sentiment": null,
+   "sentiment": {
+    "tone_non_r": 0.01,
+    "tone_r": 0.01,
+    "articles_non_r": null,
+    "articles_r": 6,
+    "tone_diff": 0.0,
+    "points": 0.0
+   },
    "headlines": [
     {
      "title": "Alaska officials close investigation into U.S. Senate race, find no criminal laws broken - PBS",
@@ -2300,6 +2307,12 @@
      "date": "Wed, 16 Dec 2026 21:14:35 GMT"
     },
     {
+     "title": "DOJ dropping Alaska midterms Senate certification lawsuit, saying case is 'moot' - ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQjNFWkhUcW9ud1c1UVRJZUNsaVBRT0gyRnFXYkVFdjF3b1htSEdnZUYxSllsS2YyNTFQVjlLQkExVFRQWTJVZGFLZldPUmtnaHJleU9QbndnRWRPclV0U1JfeXlYN2VwX1lyUDdtMEt1VVNlMl9NRl85Y1BleXhaY09udDdrbzdRN3BKcmhtclBqdWpVUThPRkotUU01MUpYdGJIdmJjWnNkTk9QOE9j0gG0AUFVX3lxTE9iem9NZGxid0xjTlFra3Fuc3pLS1NQTzNTd18xem4tYUdkb0UwNktVVVpVZ00tN0s0Z3VpRTIyTzZNQXVGY0MxRzN5elBoSllWcHp5SFctV05lN3hOc29GaGcxdEJHUm5xYjF0RHhkbkczRkxXZVYtMHBHRVZUNTFtSFJiUzYzTE90U0YyZkpxVDVSQ0J2dVREdTJSWmpySDNkaDBrUlYyTDVTbTNSWkhVNkxXYg?oc=5",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "date": "Mon, 21 Dec 2026 08:04:51 GMT"
+    },
+    {
      "title": "State finds no evidence of crime in Alaska’s U.S. Senate election - Alaska Public Media",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWkFTY1M5eDlwQTZnWWpZQUgtcTlmdWd2aGQ5WHdvUmRyYUd4MlRJVHB0all1Wjd1R0dlWFkzTzJwX1hNUkpRbXpvMWJDOWZzemNvYjZFMzRKUEt6SlBFcXBZcGtQajg1UDkxUWY0MmpHMHVoQ1FoOHRuVEFIRUNpSWhkMUI5LS1ZNWVnQ2pUOUxhNzZ1cThoalVLeW12NjFEOGp3UUFWVU1OSnF1bjdrUVdhRQ?oc=5",
      "source": "Alaska Public Media",
@@ -2310,12 +2323,6 @@
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY3g4eVVMa25vN2ZMMFVPcURDdExobDVxUldrSUNiU2FlM0dGMDUyTlN3b1hxTVhtSzhfelFoYVVLbEY1dVBXajc3ZkRTbjVmaFJjQ1Y1bXZJN3E5NXVwblpfcXNpMlE4WmhCMmlRSW5MVWdCZGFSWFlVUEtjNmVWQThjeEZPYjRNTGVtLUlhLXFabGEwMVN2UHZCVTllcWt2VnRvTA?oc=5",
      "source": "The New York Times",
      "date": "Wed, 16 Dec 2026 20:38:16 GMT"
-    },
-    {
-     "title": "Alaska closes investigation into dueling Dan Sullivans on Senate ballot after finding no evidence of crime - CBS News",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcy1CdUpZVXpka0VBRC0tbGlYOHlnM1lSUF9rZUh1VWVycEZwbTQzMWxMNXdtQnctTm1YRlM5LVFCNHFJbmlLemRvSHFmRVZ2V3NTSURWWUVDaTBualZDdFJCTVVFYk55OWs2cjdWalhlWUVjeUV0S1RZUHlmd2tmZ2FnQW1Ec2hpSVdHNF8tUjlRcjctUnlXdGFZalJHUQ?oc=5",
-     "source": "CBS News",
-     "date": "Wed, 16 Dec 2026 22:24:00 GMT"
     }
    ],
    "money": [],
@@ -2598,16 +2605,16 @@
      "date": "Wed, 16 Dec 2026 20:33:52 GMT"
     },
     {
-     "title": "Ohio Democrat Sherrod Brown sworn into office, cutting the GOP's Senate majority in final days - FOX 13 News Utah",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOEtsQnVuZ3NWQ3RyTlhIcmxWa3hCdWxrSEpfVFRmN1lpczRVcng3bElfMnYxcjYzS3NNY0V0SUE1YkQyWkJZREFkMml0WUIzWHk4MzBOMWJ5YkZ6VFdfVkUyNXF2c2hyc29VR0tNUFBlTEhwMmVaM0dkTHJ1Nk55Q1RRblc3RU5SNjdwdWsyRkIwYi00di1MUmswWHp1bnpzMFR5WUZxcHVRbFVRRlNBOE9wbUlsc0k1S0xjQ2IxU3hsNGFPMUJEYkttbDFFcHpj?oc=5",
-     "source": "FOX 13 News Utah",
-     "date": "Wed, 16 Dec 2026 06:55:58 GMT"
-    },
-    {
      "title": "Ohio Republican Jon Husted files for possible return to U.S. Senate in 2028 - WDTN.com",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS3l0U0V6cTFBc2hSZjltUm9COWMtM0dSdUM4eDlVRUxhZzRHUG1XVlJBcFFyREVaVDc0aUk5Y2I4X25WZ0dnUC0xckpEdVlUQ3ZVX0tlU0lCbjRPdk9iaFBDYkxVNm1MaG5JdDRHdzdINnBkUFZhQ014Mjd6aEMxMTMxMDFraHFtQjlWWVNrWWFUZVhHTUs5cHQ1VW84cnFzc0d0TWdvMDdNWkZkb0t3U1oyRkdSMlZhT1c3a0NTNUFGQdIBxwFBVV95cUxOSUFwanF6RnB4YXdUNjU3Nm05aHhDUjJma2NVVl9ZUGVjVmNNMjc4SkkwTWFSbG9hQXZzMWw4eHBTTFVRalJqZ1RpSmM0Rko0QXpmTl8tbjZaZ2t4VkR4aWFVSTNpZXdHTHdxZUlFVzBnZ00wWkNnaVdWV3hvaFBOdzh0OFNmNmh4eS14cno5N2pycGNHY2ZsRGJqRmpMemFzUHlaVG80LVJHb0MxdlVneEJTQzRreEotUF9BV3NmblZrckY3NmVr?oc=5",
      "source": "WDTN.com",
      "date": "Tue, 22 Dec 2026 20:28:46 GMT"
+    },
+    {
+     "title": "As rising prices impact farmers, ﻿﻿Sherrod Brown set to chair key Senate committee next year - WLWT",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYm9tejhCQXpqaV9JZDZTM2J2R0NDR3RWUkxaa2NjQmpJeDJsd2toaDhjd2FVTlc0bW85QnlManc4czZCYzhfOFVBOVZvM2llWTI4UFY2NVpqSkgybC1MU0h2ai1SMmNaTXpDR1E4aGowVmh3RE9xaXZDRDRMRzNuc09nV005SVF0WXdhS3hDczFUUWdhQ0tqMg?oc=5",
+     "source": "WLWT",
+     "date": "Sun, 20 Dec 2026 03:24:00 GMT"
     }
    ],
    "money": [],
@@ -3351,12 +3358,6 @@
    "sentiment": null,
    "headlines": [
     {
-     "title": "Talarico walks back comments on religion and gender after Paxton's win - ABC News - Breaking News, Latest News and Videos",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlBjOGxUYUZyTnFyci04a1NVcWZMb1QwMmlXOGdxaThhd0dyRkM3cENLOGhxbUxQWDZadmtWR2ZVNDNMQVJfNG1QR2cyS2JkOHczdHR1SV9KMy1SaUJrZGdPXzAzUW92a1B1N2E1TkxoVWJHbzNqVmhBLW04NkQ1ei1xTy15R1pydjhnV1EwcEtWTlFDUlJvU2hmaU1BM01lWVBGWGhGY1Jpd9IBrwFBVV95cUxNR3ZxR0lCd3piTnlxTDFOQzZHQktKYldfSWV1dmNVcHloUlNfY28ycHR1Y054dnQxSXVDaTVUYU5pWXNadTFuak5OLTRMNWY5QXBYVW5HWmFvTGFPclU4dG9lR0tRTDgyZXRDTGVfRjNRRkdGbjhSeTRVTjZ2Vm1QbHVpUUpqam9MeUlfMXdvbFluOURGWmdidU5OcXA2X3hWQjE5dDhZb0VkcnFvUWFr?oc=5",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "date": "Mon, 21 Dec 2026 17:04:41 GMT"
-    },
-    {
      "title": "James Talarico - Britannica",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IREhFWWRfcWpQYk8zNnhxeU9jcWRrVzIxWlJfZXpFU2E2aU5qMDI2RE9rTTh0b1RYZEthRWZySHFrdEtXSThJZ1ZROU5aM3k0bVZTTHRXa1owbW83clF0MA?oc=5",
      "source": "Britannica",
@@ -3379,6 +3380,12 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yT1pQbnRYOVpneDRldExFcG5KMjBTUlVtZzRLS3poVUg5V2VSc3FFZG1SZWljWVA0dlRiVGdCLVc4eHlaWGV2cXpyTlZrR3R3N0hpUEF4cWFxTFJWWW5ic0dEX1RoNHk4MXpsQnpDWTVzYnAzb0VFVkZNdFZCSlHSAYQBQVVfeXFMUHlQWU8wOHpoVFJTOEhzdWZpSWNOQ0hGY2RoZmRBMjdib0dSOG5DYzVFTW9oRE9GQzZJcDEzR2o3a085dXBjY0NfWjM0dndPYVVJRlNLaWNMMlBLT0xTLUZBR1dzM2ZzTnpoV2phd3JXaGpWeDhEV2dIVE5Sck41V0tibnNl?oc=5",
      "source": "FOX 7 Austin",
      "date": "Thu, 17 Dec 2026 17:05:46 GMT"
+    },
+    {
+     "title": "Talarico meets with pope: ‘It was the highest honor’ - The Hill",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTEl5SFgwUTh4RnNaMFVWUXR6cExPa0VnM3UycW9udk5vclZETHVMV1RQbndnN3ltRnVFR1gwTGhIVkNxdlpzcXJYUjVqQzBTaEtNdUZ2aExUN0xiQTlfa1djcmFTSEQ0NzVmd1BPd1FVd0JCdGlQeEZXNWJWS3kwakpxSdIBiAFBVV95cUxQUmIzWkh2TG8wTnIzU1UtR214d3RNLW5wdUFWVS1pM2oxOFBiU25kWE9DWjlfRGVMNXVDdW9KcUJvaTJlLTBKeEZCSHU2NXptQlhVbjlIaTdsQ2VtUVJfQlM4Y25obUhKTXF5TnpWUFg2SXN1TFNlUk9ZWVE1Rl9PcnBuRWJvT1E1?oc=5",
+     "source": "The Hill",
+     "date": "Thu, 17 Dec 2026 16:16:00 GMT"
     }
    ],
    "money": [],
@@ -4141,10 +4148,10 @@
      "date": "Tue, 22 Dec 2026 17:17:00 GMT"
     },
     {
-     "title": "Hicks: Don't remember Darline Graham for that quote. Remember this about politics. - Post and Courier",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRkRGc2xDUjJCZXV3cF9tM2ZzQUxuaGhXMWlFWEQ3X2FzcF9CTHJiWmtZc1ZicHNfc2Y4cXFHVGN4b3VEQlBNNlJXdElEVHpYMlM0eFpaSzZpYWFkOWpQWlZBYlRYYVI3U1NGdW54TkNFdXduSTJtTUw1NTlkS3NSM29iWnpqcFlQbF9HSTJxb2pfRXMwelNLSHNnbWkxVTR6VHk3UUh2c2VHMm9jVnpaUzBiMklnTmFwMVFJbTlKRWxleFcwQV9yT1psR3FnMk9GaGwxUzk5cE9QZDlaZ2tuYmNSRFdVQnByN3hLdnJXVQ?oc=5",
-     "source": "Post and Courier",
-     "date": "Wed, 16 Dec 2026 10:00:00 GMT"
+     "title": "Annie Andrews - Britannica",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45bVlDR3Q3ZDluclJKaUt2eHF2cEdyZjJZM0MyaGZrdDl5UUhKWi1kWDIxNWVoaEZsZWVFdVZUeDV3UDBocXJlQlYwX21INlRiT2dnNy1XZXIzQnByWmZj?oc=5",
+     "source": "Britannica",
+     "date": "Thu, 17 Dec 2026 08:00:00 GMT"
     }
    ],
    "money": [],
@@ -4434,22 +4441,22 @@
      "date": "Sun, 20 Dec 2026 15:56:00 GMT"
     },
     {
-     "title": "Here’s who will lead Troy Jackson’s Senate staff - Bangor Daily News",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY0Z4bGFJRzVtZG9ZWG9PeVF4cFFORWdGZy1aU1VaZ0RsVW5pWXo2ZDBOLWpRbXFiWkJmMWJ3alJLY2MzTXVXWHhxczNwZVh6ZEY3ODU5MUxua0NFcm9UNjh4ZFNhelZvaWl6dmMzZVEyRGNOM0NLcUpHZExBdURydXctUW00NThWdnE0eWRGR0ptNWxDY1U0bXJmRQ?oc=5",
-     "source": "Bangor Daily News",
-     "date": "Wed, 16 Dec 2026 16:03:59 GMT"
-    },
-    {
-     "title": "New Poll Shows Jackson with Slight Lead Over Collins in Maine Senate Race - 1019por.com",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQalIzeC0ydnV4WURZQ0VFcUg0NDdWX3p4UW03LXd3ZUdzRVdCVlhoN3JGTDQtcXg0WUdCaUFabnJOOFdKU0EzYzcxU1AyekFuQ1Z6NVhhQ2EwenRtVWxrWWlTbjVxcjluMUdwUUFfeW9idHNVRGh0VzFEMWFJRUVNZWQ5NTc1X21JX3c3TXJETFFyOHBCTFZGR3kwNVQ2U3l3OFN1WUprYUlNUQ?oc=5",
-     "source": "1019por.com",
-     "date": "Wed, 16 Dec 2026 22:49:38 GMT"
+     "title": "Susan Collins casts final vote after three decades in office - WABI",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWlBQcDE2TUtRX1I3cWJWU3lIWDJ0NWdjVkNvQ3ppeXVDamkyWXJCeW5tV24wZlRhNnpMaTFwRHUtQkZWam4tRFUxa0k4QUFfTmNVRlNvdUtRckFpTTEyb1J6S2c4VklnQ0NKSHdDS0FXTG1QcmNHcnk0aDkxVXd5eUpGdUhLS015MDhqUHJ5Y2REN0HSAacBQVVfeXFMTTlVY2lyb3dZemlJcjdzdk5LYXlTTUFhNjZkZTdBRW5VUW00MHR0TFg3SEV0VDZpRzBkUHEzNERIRTJhbk02T2hZWnFjaEJCd25xYVphMldtZHFnTHdiSTlNbTZqMXdYbERrTWhqN0RCRGtYekhmVW9DeTV4by1WalBwOUZMcnE5SEtLRTJKRVo0YTZvMTNVU3p1RURZY1lHYnVLRzBhQkU?oc=5",
+     "source": "WABI",
+     "date": "Sun, 20 Dec 2026 17:15:00 GMT"
     },
     {
      "title": "Collins, Jackson clash over key issues in Maine Senate race - WGME",
      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQaEtCN21pcURDRmVlWHJUeXdMQ2V6ZjlCRldsS253cnl3ZWdjR2FuR09LZFlrY1kzY2dXT25ldUZ1Q0JtSS1odjI0MERWWG9pTV9wa1VPNmowM2tXZHJWcGVrTTZnTncwbG1sd21JQ1E0MGxaQjdYTXlPai1Qeks4M3h4MExzTmxPYTZCT0ZUWDJpSmFfNXZPZjhSdk1oMDhJMlBlSFdQd1NLcjl5N1d6a19qSl9fT3JseHpRY0ZCZUQyQmhVdzI4dHhIZEY3TzliQlE3bElrRm1kSk9fX21xVlMwcktEZ3UzOUozenhxRndvTmhzTFRuMVVJNlZzeEpwcFpHbnZ6WDktbmc?oc=5",
      "source": "WGME",
      "date": "Thu, 17 Dec 2026 06:13:38 GMT"
+    },
+    {
+     "title": "New Poll Shows Jackson with Slight Lead Over Collins in Maine Senate Race - 1019por.com",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQalIzeC0ydnV4WURZQ0VFcUg0NDdWX3p4UW03LXd3ZUdzRVdCVlhoN3JGTDQtcXg0WUdCaUFabnJOOFdKU0EzYzcxU1AyekFuQ1Z6NVhhQ2EwenRtVWxrWWlTbjVxcjluMUdwUUFfeW9idHNVRGh0VzFEMWFJRUVNZWQ5NTc1X21JX3c3TXJETFFyOHBCTFZGR3kwNVQ2U3l3OFN1WUprYUlNUQ?oc=5",
+     "source": "1019por.com",
+     "date": "Wed, 16 Dec 2026 22:49:38 GMT"
     }
    ],
    "money": [],
@@ -5176,6 +5183,12 @@
    "sentiment": null,
    "headlines": [
     {
+     "title": "Abdul El-Sayed to be sworn into U.S. Senate using Michigan's oldest-known Quran - WXYZ 7 News Detroit",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd0NqY3Byb2o1N3ItZ3lWYmpyNXQ1cTVfVjZlOFBwSTgtcnlxRV9YWlVORHFiZEUzZS04bEpsZDd4blFNbnoyWWRpV0YwcEpkVHRVTGFnb2IxR21aRmtVQVRRekRYOS0zc1JVYU1uRHBPWVM5dmVxa1JiZm1zX1E3ZGQ5dW9saXRtaUFVQTVyYkFmVmxfbXZqSWhPMDNfRDlzNkc3cDVn?oc=5",
+     "source": "WXYZ 7 News Detroit",
+     "date": "Mon, 21 Dec 2026 15:12:00 GMT"
+    },
+    {
      "title": "Michigan Senate Odds: Abdul El-Sayed vs. Mike Rogers Odds - VegasInsider",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWm1zWi1waVRTOGtLRkVxcmg4Y3VHak94a3ZybjVtck9mVVhSOEs0bUtBbGhvcHcyU0FhNzdjci1aWldBVFhrV3A1NXdjUE51RWZJRm1qU3hoaTRqUlA1R1d3UG1tZEtWelRWSzk5X1RKbEJITEx2RTJUYTdtMjhpUzZjcnNyc0dUdnZYU0NJQWFlUQ?oc=5",
      "source": "VegasInsider",
@@ -5186,12 +5199,6 @@
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdU9lbVhDaThHMURaZ2lpVzFRSUZqQ0NXSU1QSnFfcU9ydllLWTVBYTZaMVplMkRFVUk2Zjh5c24wYi1EMzl2N20xczdyM2gtRG5kUTNJWGVneWtDSUpJRjBfUzBobC14QTNKTXNHb3JpVnZrdXR3REVGUWkwWXVValNkNUV5MElsY1HSAY8BQVVfeXFMTWZnS1RGNERXWmpnakU5YWRMQVQwSU5rOFVCclA1Q0xleERMRS1RQnlVQjBLNTFEb011X2lDZy1tSFBZeTRLN3dHTUFvQnVaeVplWVZ0Q1d1eURtbF9wZnpmcUVkNDZ1Um9LSW1iZVFjSV9TYS1iREtBREVVUHRfckwtMUd4NWdjMDNPZ1l1MHM?oc=5",
      "source": "The Hill",
      "date": "Thu, 17 Dec 2026 21:09:00 GMT"
-    },
-    {
-     "title": "Abdul El-Sayed to be sworn into U.S. Senate using Michigan's oldest-known Quran - WXYZ 7 News Detroit",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd0NqY3Byb2o1N3ItZ3lWYmpyNXQ1cTVfVjZlOFBwSTgtcnlxRV9YWlVORHFiZEUzZS04bEpsZDd4blFNbnoyWWRpV0YwcEpkVHRVTGFnb2IxR21aRmtVQVRRekRYOS0zc1JVYU1uRHBPWVM5dmVxa1JiZm1zX1E3ZGQ5dW9saXRtaUFVQTVyYkFmVmxfbXZqSWhPMDNfRDlzNkc3cDVn?oc=5",
-     "source": "WXYZ 7 News Detroit",
-     "date": "Mon, 21 Dec 2026 15:12:00 GMT"
     },
     {
      "title": "Abdul El-Sayed | Michigan Senate, Israel, ICE, Positions, Religion, & Background - Britannica",
@@ -6933,12 +6940,6 @@
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOalQybTRRc1pfeUVaZDNQYjdhaVhaVjRfZFJuZG1QSEozYk44SVBSUzBnRkNnUm81VTAtQW43WlowNE85MUtoMm5fajFrWXoxalNaajdJZmhfbFdWLUdxblc5Vjl4NVBUM0R6UFJ5dzMxd1NUYVNrdTN5bFlsemszWUNITTZ2WFFaT1RMME85NzZITjdYenZFYm9JTng1VUVwWU83azBWcDFMbTYzR1JTTjR6V1hzdmJoY3c?oc=5",
      "source": "The Independent",
      "date": "Thu, 17 Dec 2026 01:24:00 GMT"
-    },
-    {
-     "title": "‘Not a Fan of the President’: Michele Tafoya Reveals She Rejected Trump’s Offer to Campaign With Her in Minnesota - Mediaite",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTmJqcTNhVEFpZU9rb1NOREhWanFwWms5RXlYODEtZThGaGFRQnozZFJSMUgxNnhKRXl2em5hR2FoOHZwQTBCdS10aGdIMjAwQ0VKaWY0Tkk0OVlSc1hCZWVmWXVGWEE2OG82ZzlxU1FFX0REN0x6cC1RbFRLTWt0bU9tNWVrNGo5R3IxMmh3NHg2NmRVUl95UzZqbDIzeWhURmR5LWpETDgwS2VkSmt2LUs3UU5jbEtjdzhqRURua01xQ3FPTVhnV3JKSUphNi1tSUVFQlYzLWFlcTZIR2ZFR3JSdjQ?oc=5",
-     "source": "Mediaite",
-     "date": "Wed, 16 Dec 2026 20:14:00 GMT"
     }
    ],
    "money": [],
@@ -9162,12 +9163,6 @@
      "date": "Mon, 21 Dec 2026 13:23:00 GMT"
     },
     {
-     "title": "Natchitoches 24-year-old announces campaign for Louisiana House District 22 - KALB | News Channel 5",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVURGVWs0TUNBdHo2RkNhVlhYYWJaemFRdm5nNkVhenlzOGl4LW9pYUV2cXNhLUFqa01IQ0dTb21lLWxBTkY1YkZIZXcwRkNNRmxRNVVQQzFnVFZOZUJrRm1TRFVHcjQ2LWJBdzVmQVNyT2I0SjhaWEVadWp0NXZxeU04cnhkVHpWakpCQjN3Q05kUlhHQ1NkcTNxenBJbFVNU0YteVoxUdIBuwFBVV95cUxNazdnQUtNQS1CYTlOZlF6NHphbmxfV3V5S3g0YW95TGxGdklRQjJlOFdXUTNoQTZUUVM5RVhENlhMUm1UdVhrblh3dlhZV2ZKRDRrbFNHQ1hWTkhfUzdacjFOdGhaVTZsTFVCajJzZ0tqeVptWVV1T0lrS2NnX1NMaTl0YVJXaTFZbHJrd2RjdjNhLVhCQ09UcTd1aXIzQzNDemtqc2QzMDVkQ0ozOFBvbTZFTndrRC1uYTRR?oc=5",
-     "source": "KALB | News Channel 5",
-     "date": "Fri, 18 Dec 2026 02:24:00 GMT"
-    },
-    {
      "title": "How Louisiana Voted in the 2026 Election by Race, Gender, Age and Education - The New York Times",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPajctMmstRHpqWmFqbHZXNW5IenVxZ0lDX3d3TEhzaVJuNDVndi1wLTBCT1lEa3k3YkNhTVQ2N0c5OVcxUTIzdFdjQVJtdGNCZGIyUUVoTGJmQ0FRTi1YSGwySjhfcm92UU96Q1ctYk1saFZFbGtEVmNkYVpkeGpNelRnNU4?oc=5",
      "source": "The New York Times",
@@ -9178,6 +9173,12 @@
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYXFYclRFdFdmZmN4c3JsZHlUaFI2TlBPUjRtMmpWdk4xUEx1WDVyZU14WjFMNVJjWTItNHZENlZaU3dxZTFVbHU0TkhTXzdxemx5cnNsUXFEa1l2ZldPTmZpNGcxMmE0X1NWMlRoSTNyOHl5TUM5MW0wdWExb1oxdTVEZmZIZHF4UGdZenNybnJnNUZmMlFtdG9hMXRsWnhqOE1ibHpNTFNNWWN1WFJ0RGVkdzN5U1ZnaDNGejUtcWlaX0JG0gHKAUFVX3lxTE5maThfSFVhR0dNcUdSUkRSV1pJd0E4cElVQ1k5OEZSM2t6M0REWS1RR3p5Smp2RGthVW55WWJDYVNYRFZoNkhsMDVSb0o5ckYweDRUSER1Y1pMOG1hTFdvQU1MeF9qSDBrbkdGSFRtR3JHci1mYW9SSWczMS1ka3hXb2VtUUxtOG1IYTBrWUxaTUNBcG8tbmN1YkszeUtMdlIwbEdqV3BiSnRqM1RQZlVtYlVhclpVaTdPeUs2d3p5RklsOWhyZnlPUFE?oc=5",
      "source": "NOLA.com",
      "date": "Sun, 20 Dec 2026 10:00:00 GMT"
+    },
+    {
+     "title": "Republicans eye Johnson, Scalise seats in Louisiana amid speculation over next moves - The Hill",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMm5tOVppaUdlNDFVM3JLc0kyWlNScGJyX1lrcEVKd3ladnNvdVZvV09sTHFHRVQtVmc3ejVYTHNXZ1FXRGlqWUk2RDNlWkNfTXkyc2ppYXlMT3d0d0xVcUktNWNSMGUzenRET3Z4RXFoY29Sd2gzdEsxX0JxdTMweC16MjJhdTlnRlJueDZLb0tQSVoy?oc=5",
+     "source": "The Hill",
+     "date": "Tue, 22 Dec 2026 11:00:00 GMT"
     }
    ],
    "money": [],
@@ -15471,8 +15472,8 @@
      "license": "Uso libre con atribución",
      "what": "Tono y volumen de miles de medios de EE. UU.",
      "status": {
-      "ok": false,
-      "records": 0
+      "ok": true,
+      "records": 1
      }
     },
     {
@@ -15484,7 +15485,7 @@
      "what": "Titulares recientes por carrera, con enlace al medio.",
      "status": {
       "ok": true,
-      "records": 52
+      "records": 51
      }
     }
    ]
